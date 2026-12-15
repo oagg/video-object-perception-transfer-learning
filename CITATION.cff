@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Si utilizas este software o sus resultados, cita la versión y el protocolo experimental."
+type: software
+title: "Video Object Perception: measured transfer in a DINO–SAM–CLIP video pipeline"
+version: 0.2.0
+authors:
+  - family-names: Gordillo
+    given-names: Omar Andrés
+    affiliation: Universidad San Francisco de Quito
+abstract: >-
+  Proyecto académico de percepción por video con Grounding DINO, adaptación
+  parcial del decoder SAM 2.1 y un adaptador residual CLIP. Contiene pilotos
+  medidos en dev y evaluación controlada de SAM; incluye CLIP adaptado y
+  resultados congelados de 418 videos dev y 419 videos hold-out. El ganador
+  depende de la agregación macro o ponderada; no se afirma significancia.
+keywords:
+  - computer vision
+  - video instance segmentation
+  - transfer learning
+  - reproducible research
+license: MIT

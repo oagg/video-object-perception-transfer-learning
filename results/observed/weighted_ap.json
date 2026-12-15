@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "analysis": "post_hoc_descriptive_no_model_or_evaluator_execution",
+  "source": {
+    "path": "results/observed/final_category_metrics.csv",
+    "sha256": "cc41154dc41c49c98fe3b46e5c12bd148b2d33ce748eda9b4b8be917bb16002b"
+  },
+  "definition": "sum(category_AP * annotated_instances) / sum(annotated_instances), evaluable categories only; not pooled AP",
+  "null_policy": "Exclude missing category AP from numerator and denominator; never replace with zero",
+  "splits": {
+    "dev": {
+      "dino": {
+        "macro_ap": 0.1450015434321226,
+        "instance_weighted_category_ap": 0.26856398215779703,
+        "evaluable_categories": 97,
+        "evaluable_instances": 870
+      },
+      "clip_context": {
+        "macro_ap": 0.14033017726240382,
+        "instance_weighted_category_ap": 0.11830390831642894,
+        "evaluable_categories": 97,
+        "evaluable_instances": 870
+      },
+      "clip_masked": {
+        "macro_ap": 0.15678485738576078,
+        "instance_weighted_category_ap": 0.14940943949345634,
+        "evaluable_categories": 97,
+        "evaluable_instances": 870
+      },
+      "clip_adapted": {
+        "macro_ap": 0.17808586008542807,
+        "instance_weighted_category_ap": 0.26825497706138457,
+        "evaluable_categories": 97,
+        "evaluable_instances": 870
+      },
+      "paired_categories": {
+        "count": 97,
+        "wins": 49,
+        "losses": 30,
+        "ties": 18
+      }
+    },
+    "holdout": {
+      "dino": {
+        "macro_ap": 0.15038770105165153,
+        "instance_weighted_category_ap": 0.25605254302957164,
+        "evaluable_categories": 96,
+        "evaluable_instances": 982
+      },
+      "clip_context": {
+        "macro_ap": 0.12738276964677653,
+        "instance_weighted_category_ap": 0.09904768553396272,
+        "evaluable_categories": 96,
+        "evaluable_instances": 982
+      },
+      "clip_masked": {
+        "macro_ap": 0.14544871036910068,
+        "instance_weighted_category_ap": 0.1254020619219648,
+        "evaluable_categories": 96,
+        "evaluable_instances": 982
+      },
+      "clip_adapted": {
+        "macro_ap": 0.15853779203601873,
+        "instance_weighted_category_ap": 0.21883739024357138,
+        "evaluable_categories": 96,
+        "evaluable_instances": 982
+      },
+      "paired_categories": {
+        "count": 96,
+        "wins": 43,
+        "losses": 36,
+        "ties": 17
+      }
+    }
+  }
+}

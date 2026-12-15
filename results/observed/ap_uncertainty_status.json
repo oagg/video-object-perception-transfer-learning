@@ -1,0 +1,13 @@
+{
+  "status": "not_available_without_recomputing_split_AP",
+  "source": {
+    "path": "results/observed/final_category_metrics.csv",
+    "sha256": "cc41154dc41c49c98fe3b46e5c12bd148b2d33ce748eda9b4b8be917bb16002b"
+  },
+  "requested_replicates": 2000,
+  "seed": 42,
+  "intervals": null,
+  "reason": "Lightweight snapshots contain aggregate category AP and matches, not all GT/prediction masks or sufficient evaluator state. Aggregate AP cannot be recovered by averaging per-video AP. Holdout metric recomputation is prohibited in this revision.",
+  "implemented_helper": "scripts/evidence_statistics.py:paired_video_bootstrap; fixture-tested, not run on experiment data",
+  "interpretation": "No claim that the effect is significant OR indistinguishable from noise is supported by an unavailable interval. One training seed; dev checkpoint selection; scene independence unverified."
+}

@@ -1,0 +1,300 @@
+{
+  "schema_version": 2,
+  "status": "measured_full_dev_and_frozen_holdout",
+  "seed": 42,
+  "catalog": {
+    "total": 100,
+    "adaptable": 90,
+    "reserved_ids": [
+      142,
+      173,
+      181,
+      196,
+      346,
+      600,
+      675,
+      784,
+      1095,
+      1097
+    ]
+  },
+  "data": {
+    "counts": {
+      "train": {
+        "videos": 3076,
+        "instances": 7565
+      },
+      "dev": {
+        "videos": 418,
+        "instances": 870
+      },
+      "holdout": {
+        "videos": 419,
+        "instances": 982
+      }
+    },
+    "sample_counts": {
+      "train": 13394,
+      "dev": 1323
+    },
+    "dev_categories_without_adaptation_samples": [
+      384,
+      766,
+      1009
+    ],
+    "source_metadata_videos": {
+      "train": 0,
+      "dev": 0,
+      "holdout": 0
+    },
+    "dev_holdout_video_ids_disjoint": true
+  },
+  "pilot": {
+    "scope": {
+      "split": "dev",
+      "video_ids": [
+        221,
+        746,
+        382,
+        606,
+        205
+      ],
+      "partial_run": true,
+      "annotation_file": "data/prepared_100_v1/dev.json",
+      "selection_method": "explicit_dev_ids_for_category_diversity",
+      "annotation_sha256": "9b4f4654301e57ee32f4f433a511ef412f34eaa24394a748faf8895fe8907aff"
+    },
+    "videos": 5,
+    "frames": 122,
+    "annotated_categories": 27,
+    "wall_seconds": 201.90430493839085,
+    "peak_allocated_gib": 4.3741865158081055,
+    "peak_reserved_gib": 5.896484375,
+    "token_group_count": 2,
+    "prompt_tokens": [
+      253,
+      64
+    ],
+    "diagnostic_profile": true
+  },
+  "sam": {
+    "before": {
+      "oracle": {
+        "iou": 0.8830167556322133,
+        "dice": 0.9317049089686984
+      },
+      "perturbed": {
+        "iou": 0.7776308130941276,
+        "dice": 0.8398195649560728
+      }
+    },
+    "after": {
+      "oracle": {
+        "iou": 0.8831043111773268,
+        "dice": 0.9335926653619738
+      },
+      "perturbed": {
+        "iou": 0.8751364402437809,
+        "dice": 0.9276896354780638
+      }
+    },
+    "paired": {
+      "oracle": {
+        "samples": 1323,
+        "videos": 242,
+        "mean_iou_delta": 8.755554511364082e-05,
+        "median_iou_delta": -0.0032004281604561813,
+        "improved": 588,
+        "worsened": 735,
+        "unchanged": 0,
+        "video_cluster_bootstrap_95_percentile": [
+          -0.007756396438446881,
+          0.008715244407440138
+        ],
+        "replicates": 2000
+      },
+      "perturbed": {
+        "samples": 1323,
+        "videos": 242,
+        "mean_iou_delta": 0.09750562714965312,
+        "median_iou_delta": 0.0038479201106005334,
+        "improved": 715,
+        "worsened": 608,
+        "unchanged": 0,
+        "video_cluster_bootstrap_95_percentile": [
+          0.07399683528283632,
+          0.12142305120781048
+        ],
+        "replicates": 2000
+      },
+      "interpretation": "Exploratory paired uncertainty conditional on one run, selected checkpoint, prepared samples and synthetic jitter policy. Videos, not frames, are resampled. Not independent-test significance; scene independence and training-seed variance are unverified."
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.11892103651710306,
+        "train_iou": 0.859251588102312,
+        "dev_loss": 0.10242184397193603,
+        "dev_iou": 0.881722038688256
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.10764837458846942,
+        "train_iou": 0.8625707181109595,
+        "dev_loss": 0.10403896289232073,
+        "dev_iou": 0.8814984430119303
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.10102918260342184,
+        "train_iou": 0.8650011845940352,
+        "dev_loss": 0.09829211082360169,
+        "dev_iou": 0.8831043111773266
+      }
+    ],
+    "selected_epoch": 3,
+    "parameters": {
+      "total": 80850178,
+      "trainable": 4190437
+    },
+    "trainable_with_nonzero_gradient": 103,
+    "frozen_with_gradient": 0
+  },
+  "model_revisions": {
+    "dino_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "clip_revision": "57c216476eefef5ab752ec549e440a49ae4ae5f3",
+    "sam_checkpoint_sha256": "a2345aede8715ab1d5d31b4a509fb160c5a4af1970f199d9054ccfb746c004c5"
+  },
+  "pending": [
+    "Independent scene/duplicate audit",
+    "Training-seed variance",
+    "External deployment validation"
+  ],
+  "limits": [
+    "Classification F1 and mean mask IoU are conditional on matching.",
+    "AP categories with no evaluable GT are excluded, not assigned zero.",
+    "Reserved text names enter KL regularization, but no reserved labeled crops update weights.",
+    "Source IDs are absent; near-duplicate/scene independence remains unverified.",
+    "Only one seed and one synthetic box-jitter policy; no deployment claim.",
+    "Full checkpoints/raw annotations/predictions were not exported; hashes of absent files are recorded rather than locally reverified."
+  ],
+  "clip": {
+    "epochs": 8,
+    "best_epoch": 7,
+    "initial_pred_macro_f1": 0.43980717076333015,
+    "best_pred_macro_f1": 0.5184110515654273,
+    "beats_initial": true
+  },
+  "final": {
+    "frozen_code_sha256": "5975712aca5e79c1f6c6cfa9ae7fdcb360a4554335f4e64637259cbcc8297463",
+    "reference_run": "runs/exp100_v1/dev_compare_sam_clip",
+    "validation": {
+      "transfer_files_verified": 103,
+      "full_split_membership": true,
+      "reserved_labeled_adaptation_samples": 0,
+      "matched_geometry_shared": true,
+      "frozen_code_and_final_model_provenance": true,
+      "note": "Checkpoints, raw annotations, full predictions and external SAM source were not transferred; their recorded hashes are retained, not locally reverified."
+    },
+    "splits": {
+      "dev": {
+        "videos": 418,
+        "variants": {
+          "clip_adapted": {
+            "AP": 0.17808586008542807,
+            "base_AP": 0.17794874590322607,
+            "reserved_AP": 0.17927875347058514,
+            "matched_macro_f1": 0.5904204028989943,
+            "track_coverage": 0.7988505747126436,
+            "matched_tracks": 695,
+            "ground_truth_tracks": 870,
+            "predicted_tracks": 4788,
+            "unmatched_predictions": 4093
+          },
+          "clip_context": {
+            "AP": 0.14033017726240385,
+            "base_AP": 0.14418213715385877,
+            "reserved_AP": 0.10681812620674616,
+            "matched_macro_f1": 0.48152779134067963,
+            "track_coverage": 0.7988505747126436,
+            "matched_tracks": 695,
+            "ground_truth_tracks": 870,
+            "predicted_tracks": 4788,
+            "unmatched_predictions": 4093
+          },
+          "clip_masked": {
+            "AP": 0.1567848573857608,
+            "base_AP": 0.15437663772372365,
+            "reserved_AP": 0.17773636844548418,
+            "matched_macro_f1": 0.49446304554964565,
+            "track_coverage": 0.7988505747126436,
+            "matched_tracks": 695,
+            "ground_truth_tracks": 870,
+            "predicted_tracks": 4788,
+            "unmatched_predictions": 4093
+          },
+          "dino": {
+            "AP": 0.14500154343212263,
+            "base_AP": 0.1493816305142552,
+            "reserved_AP": 0.10689478581756884,
+            "matched_macro_f1": 0.40574483401503336,
+            "track_coverage": 0.7988505747126436,
+            "matched_tracks": 695,
+            "ground_truth_tracks": 870,
+            "predicted_tracks": 4788,
+            "unmatched_predictions": 4093
+          }
+        }
+      },
+      "holdout": {
+        "videos": 419,
+        "variants": {
+          "clip_adapted": {
+            "AP": 0.15853779203601873,
+            "base_AP": 0.15052912894187978,
+            "reserved_AP": 0.22741229464561358,
+            "matched_macro_f1": 0.5450395367353955,
+            "track_coverage": 0.7576374745417516,
+            "matched_tracks": 744,
+            "ground_truth_tracks": 982,
+            "predicted_tracks": 4727,
+            "unmatched_predictions": 3983
+          },
+          "clip_context": {
+            "AP": 0.12738276964677653,
+            "base_AP": 0.12330945843772514,
+            "reserved_AP": 0.16241324604461851,
+            "matched_macro_f1": 0.46752974800641073,
+            "track_coverage": 0.7576374745417516,
+            "matched_tracks": 744,
+            "ground_truth_tracks": 982,
+            "predicted_tracks": 4727,
+            "unmatched_predictions": 3983
+          },
+          "clip_masked": {
+            "AP": 0.14544871036910065,
+            "base_AP": 0.1359811258778683,
+            "reserved_AP": 0.22686993699369934,
+            "matched_macro_f1": 0.4573540826636163,
+            "track_coverage": 0.7576374745417516,
+            "matched_tracks": 744,
+            "ground_truth_tracks": 982,
+            "predicted_tracks": 4727,
+            "unmatched_predictions": 3983
+          },
+          "dino": {
+            "AP": 0.15038770105165153,
+            "base_AP": 0.14562763520010436,
+            "reserved_AP": 0.19132426737495709,
+            "matched_macro_f1": 0.41524274872220235,
+            "track_coverage": 0.7576374745417516,
+            "matched_tracks": 744,
+            "ground_truth_tracks": 982,
+            "predicted_tracks": 4727,
+            "unmatched_predictions": 3983
+          }
+        }
+      }
+    }
+  }
+}

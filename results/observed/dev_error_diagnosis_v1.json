@@ -1,0 +1,170 @@
+{
+  "scope": "Descriptive counts on existing dev matched pairs; no holdout read, no evaluator calls. Not an additive decomposition of AP loss.",
+  "sources": [
+    {
+      "path": "results/observed/dev_metrics.json",
+      "sha256": "510e0329c6652b4dee6de682b75d2173be757a0eef4803914f8ab7273c429e07"
+    },
+    {
+      "path": "results/observed/category_support.csv",
+      "sha256": "b2e733f589f3a0755c0a0f462e5c04bf87a3b06f600e692264bf609e702156f6"
+    },
+    {
+      "path": "results/exploratory/dev_confidence_v1/audit.json",
+      "sha256": "f8577488ab230f974eb33b84a220bb6c3e66b9e561e189d7928e1b3a2e799a2f"
+    },
+    {
+      "path": "configs/experiment_100_v1_clip.yaml",
+      "sha256": "01de26a8f86d84a10cce5afb920b307004182098e4686d56f5c73e25d97a5d42"
+    },
+    {
+      "path": "src/cv_pipeline/pipeline.py",
+      "sha256": "8c0f34c40ee11888845fa743cb77ef3264d7f5f7a847de7689edb5b787829e47"
+    },
+    {
+      "path": "src/cv_pipeline/training.py",
+      "sha256": "23e4349c5d5af75186943074ba2848284d5546c6dc30b6aeb5c75f37f34bd288"
+    }
+  ],
+  "gt_partition": {
+    "total": 870,
+    "geometrically_matched_correct_label": 480,
+    "geometrically_matched_wrong_label": 215,
+    "unmatched_gt": 175
+  },
+  "prediction_partition": {
+    "total": 4788,
+    "geometrically_matched": 695,
+    "unmatched": 4093,
+    "unmatched_fraction": 0.8548454469507101
+  },
+  "accuracy_conditional_on_geometry": 0.6906474820143885,
+  "correct_class_matched_gt_fraction": 0.5517241379310345,
+  "top_matched_confusions": [
+    {
+      "actual": "person",
+      "predicted": "glove",
+      "count": 17
+    },
+    {
+      "actual": "person",
+      "predicted": "trousers",
+      "count": 6
+    },
+    {
+      "actual": "person",
+      "predicted": "toy",
+      "count": 4
+    },
+    {
+      "actual": "watch",
+      "predicted": "sock",
+      "count": 4
+    },
+    {
+      "actual": "cabinet",
+      "predicted": "refrigerator",
+      "count": 4
+    },
+    {
+      "actual": "cup",
+      "predicted": "vase",
+      "count": 3
+    },
+    {
+      "actual": "person",
+      "predicted": "fan",
+      "count": 3
+    },
+    {
+      "actual": "trousers",
+      "predicted": "coat",
+      "count": 3
+    },
+    {
+      "actual": "table",
+      "predicted": "chopping_board",
+      "count": 3
+    },
+    {
+      "actual": "person",
+      "predicted": "sofa",
+      "count": 3
+    },
+    {
+      "actual": "bowl",
+      "predicted": "bucket",
+      "count": 3
+    },
+    {
+      "actual": "person",
+      "predicted": "sock",
+      "count": 3
+    }
+  ],
+  "label_changes_same_geometry": {
+    "clip_adapted": {
+      "correct_labels_on_shared_matches": 480,
+      "corrected_by_adapter": 0,
+      "regressed_by_adapter": 0
+    },
+    "clip_context": {
+      "correct_labels_on_shared_matches": 303,
+      "corrected_by_adapter": 221,
+      "regressed_by_adapter": 44
+    },
+    "clip_masked": {
+      "correct_labels_on_shared_matches": 315,
+      "corrected_by_adapter": 176,
+      "regressed_by_adapter": 11
+    },
+    "dino": {
+      "correct_labels_on_shared_matches": 451,
+      "corrected_by_adapter": 164,
+      "regressed_by_adapter": 135
+    }
+  },
+  "segmentation_conditional": {
+    "matched_frame_instances": 16850,
+    "gt_frame_instances": 19151,
+    "predicted_frame_instances": 67755,
+    "unmatched_frame_instances": 2301,
+    "unmatched_frame_predictions": 50905,
+    "coverage": 0.8798496162080309,
+    "mean_iou": 0.8497389311008059,
+    "mean_dice": 0.9054572650639211,
+    "boundary_f": 0.8846510826802114,
+    "matching_threshold": 0.1,
+    "boundary_tolerance": "0.008 * image diagonal, rounded, minimum 1 pixel"
+  },
+  "training_person_support": {
+    "id": "773",
+    "name": "person",
+    "reserved": "False",
+    "official_train_videos": "2092",
+    "official_train_instances": "2732",
+    "official_val_videos": "495",
+    "official_val_instances": "569",
+    "train_videos": "2092",
+    "train_instances": "2732",
+    "train_eligible_samples": "12044",
+    "train_selected_samples": "200",
+    "train_selected_videos": "200",
+    "train_selected_instances": "200",
+    "dev_videos": "240",
+    "dev_instances": "265",
+    "dev_eligible_samples": "1193",
+    "dev_selected_samples": "20",
+    "dev_selected_videos": "20",
+    "dev_selected_instances": "20"
+  },
+  "attribution_limit": "Aggregate evidence cannot distinguish how many unmatched tracks are duplicates, genuinely spurious objects, poor temporal overlap, or objects outside filtered annotations. No ID-switch metric or record-level unmatched class/confidence distribution is present.",
+  "code_observations": [
+    "A detection not matched by geometric IoU creates a new track immediately; no multi-event birth confirmation.",
+    "Association is class-independent mask-IoU Hungarian matching, without appearance reidentification.",
+    "All tracks with any mask are exported; no calibrated unknown/background rejection.",
+    "Final label is argmax of mean class evidence; there is no unknown category.",
+    "All classifier variants use mean DINO detection score for AP ranking, irrespective of CLIP label confidence.",
+    "Adapter trains on selected positive GT/SAM-jitter crops, not the full set of false DINO/association proposals at inference."
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "sources": [
+    {
+      "path": "results/observed/final_category_metrics.csv",
+      "sha256": "cc41154dc41c49c98fe3b46e5c12bd148b2d33ce748eda9b4b8be917bb16002b"
+    },
+    {
+      "path": "results/exploratory/dev_confidence_v1/audit.json",
+      "sha256": "f8577488ab230f974eb33b84a220bb6c3e66b9e561e189d7928e1b3a2e799a2f"
+    },
+    {
+      "path": "results/observed/final_summary.json",
+      "sha256": "7e4bb3aedfb11ecca4b6e5d0a4b81d3ed7363bc2c9a0dd6c9759bd4bde3d9c91"
+    }
+  ],
+  "dev_classification_groups": {
+    "no_geometric_match": {
+      "count": 4093,
+      "median": {
+        "detector_score": 0.34852370619773865,
+        "clip_relative_score": 0.18599346541220851,
+        "cosine_margin": 0.004847160644001425,
+        "temporal_agreement": 0.6,
+        "detection_events": 3.0
+      }
+    },
+    "correct_class_matched": {
+      "count": 480,
+      "median": {
+        "detector_score": 0.45850008172102463,
+        "clip_relative_score": 0.5735507930490078,
+        "cosine_margin": 0.018508713940779353,
+        "temporal_agreement": 0.9128787878787878,
+        "detection_events": 11.0
+      }
+    },
+    "wrong_class_matched": {
+      "count": 215,
+      "median": {
+        "detector_score": 0.4101063733299573,
+        "clip_relative_score": 0.20124275974792602,
+        "cosine_margin": 0.004085507243871689,
+        "temporal_agreement": 0.5,
+        "detection_events": 8.0
+      }
+    }
+  },
+  "dev_localization": {
+    "counts": {
+      "gt_instances_on_detector_events": 9698,
+      "localized_at_0.3": 8267,
+      "localized_at_0.5": 7765,
+      "localized_at_0.75": 6889,
+      "localized_with_correct_dino_class_at_0.5": 4664
+    },
+    "recall": {
+      "localized_at_0.3": 0.8524438028459477,
+      "localized_at_0.5": 0.8006805526912766,
+      "localized_at_0.75": 0.7103526500309342,
+      "localized_with_correct_dino_class_at_0.5": 0.48092390183543
+    },
+    "scope": "Best available box per GT on detector events, before one-to-one matching; not official AP/AR."
+  },
+  "holdout_unmatched_predictions": 3983,
+  "unmatched_by_category": null,
+  "unmatched_confidence_histogram": null,
+  "reason": "The lightweight audit has group medians only. No record-level category/confidence mapping for unmatched predictions was transferred. Do not infer histograms from medians or confusion matrices of matched tracks.",
+  "scope": "No geometric match does not prove an object is absent; filtered vocabulary and annotations limit interpretation."
+}

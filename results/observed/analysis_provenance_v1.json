@@ -1,0 +1,66 @@
+{
+  "inputs": [
+    {
+      "path": "results/observed/final_category_metrics.csv",
+      "sha256": "cc41154dc41c49c98fe3b46e5c12bd148b2d33ce748eda9b4b8be917bb16002b"
+    },
+    {
+      "path": "results/observed/final_summary.json",
+      "sha256": "7e4bb3aedfb11ecca4b6e5d0a4b81d3ed7363bc2c9a0dd6c9759bd4bde3d9c91"
+    },
+    {
+      "path": "results/exploratory/dev_confidence_v1/audit.json",
+      "sha256": "f8577488ab230f974eb33b84a220bb6c3e66b9e561e189d7928e1b3a2e799a2f"
+    }
+  ],
+  "tools": [
+    {
+      "path": "scripts/analyze_recorded_evidence.py",
+      "sha256": "9608d8bcd83262b54407a6dd060ec830b1b5166772ba72586d73d2e81a9e6b2e"
+    },
+    {
+      "path": "scripts/evidence_statistics.py",
+      "sha256": "9ea04a2b222ad2bb4f8e991d33a92e1b420640faf0f227cac8245acfecfa7bd4"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "results/observed/weighted_ap.json",
+      "sha256": "b2cc04021bf31f5a401870cd1b79191d1a0d8560ebf36982c566423d7fa2ccb0"
+    },
+    {
+      "path": "results/observed/reserved_support.json",
+      "sha256": "f9d40707eac6d9555192a55c6f10aacd171c79473c67648e525532d6d70a1fc1"
+    },
+    {
+      "path": "results/observed/category_comparison_v1.csv",
+      "sha256": "a15f3d7c402b771098359335dc176101e0a80918431506ea59866923693d8edb"
+    },
+    {
+      "path": "results/observed/ap_uncertainty_status.json",
+      "sha256": "3a57fc2b11fda865b5d0a9b9cc9f79e02330563237f8aff2785e39e7cffc6f0e"
+    },
+    {
+      "path": "results/observed/unmatched_diagnostics_v1.json",
+      "sha256": "da85f8eb7ec7fc9f391c11371521ece8f8f47b000e66044cc4fd205c1d00bab0"
+    },
+    {
+      "path": "docs/assets/sam_uncertainty_context_v1.png",
+      "sha256": "e6ec597d34234ceac130517cfc76388f022e021cda377db0c59238417aa51fe6"
+    },
+    {
+      "path": "docs/informe/tables/categories_dev.tex",
+      "sha256": "069e668b20fe81fd8b6fa53ffec2c9fa0571cbb4bdcca325bf5ffd528efe5b30"
+    },
+    {
+      "path": "docs/informe/tables/categories_holdout.tex",
+      "sha256": "b83d241f018b7ba2f0f23011c71ce7f0bcc29fa9e2530b2470ac905794f45c58"
+    },
+    {
+      "path": "docs/assets/ap_delta_support_v1.png",
+      "sha256": "3a280cd073bd5f1afb308871007b65f5b4d448cf1e54dbaeac3a34a8f59f59eb"
+    }
+  ],
+  "new_model_runs": 0,
+  "holdout_evaluator_runs": 0
+}

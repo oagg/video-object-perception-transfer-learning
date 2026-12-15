@@ -1,0 +1,83 @@
+{
+  "selection": {
+    "epochs": 8,
+    "best_epoch": 7,
+    "initial_pred_macro_f1": 0.43980717076333015,
+    "best_pred_macro_f1": 0.5184110515654273,
+    "beats_initial": true
+  },
+  "history": [
+    {
+      "epoch": "1",
+      "train_loss": "2.261413315931956",
+      "gt_accuracy": "0.49206349206349204",
+      "gt_macro_f1": "0.4708582752460422",
+      "pred_accuracy": "0.5018896447467877",
+      "pred_macro_f1": "0.4748174831515947",
+      "pred_coverage": "1.0"
+    },
+    {
+      "epoch": "2",
+      "train_loss": "2.1026492629732405",
+      "gt_accuracy": "0.5026455026455027",
+      "gt_macro_f1": "0.4768437521467724",
+      "pred_accuracy": "0.5154950869236583",
+      "pred_macro_f1": "0.4841831334414911",
+      "pred_coverage": "1.0"
+    },
+    {
+      "epoch": "3",
+      "train_loss": "1.9798482747305006",
+      "gt_accuracy": "0.5049130763416477",
+      "gt_macro_f1": "0.4826891619217252",
+      "pred_accuracy": "0.5192743764172335",
+      "pred_macro_f1": "0.49058934878876564",
+      "pred_coverage": "1.0"
+    },
+    {
+      "epoch": "4",
+      "train_loss": "1.9530328052384514",
+      "gt_accuracy": "0.526832955404384",
+      "gt_macro_f1": "0.5040080225319052",
+      "pred_accuracy": "0.528344671201814",
+      "pred_macro_f1": "0.49608727997576424",
+      "pred_coverage": "1.0"
+    },
+    {
+      "epoch": "5",
+      "train_loss": "1.8887670477231344",
+      "gt_accuracy": "0.528344671201814",
+      "gt_macro_f1": "0.5075927110550935",
+      "pred_accuracy": "0.5313681027966742",
+      "pred_macro_f1": "0.502250796943225",
+      "pred_coverage": "1.0"
+    },
+    {
+      "epoch": "6",
+      "train_loss": "1.8467742494174413",
+      "gt_accuracy": "0.5411942554799698",
+      "gt_macro_f1": "0.514487858661247",
+      "pred_accuracy": "0.544973544973545",
+      "pred_macro_f1": "0.5132800761875262",
+      "pred_coverage": "1.0"
+    },
+    {
+      "epoch": "7",
+      "train_loss": "1.7872335655348641",
+      "gt_accuracy": "0.5336356764928194",
+      "gt_macro_f1": "0.5059792022858659",
+      "pred_accuracy": "0.5479969765684052",
+      "pred_macro_f1": "0.5184110515654273",
+      "pred_coverage": "1.0"
+    },
+    {
+      "epoch": "8",
+      "train_loss": "1.7402725242433095",
+      "gt_accuracy": "0.5411942554799698",
+      "gt_macro_f1": "0.5180401374661188",
+      "pred_accuracy": "0.5434618291761149",
+      "pred_macro_f1": "0.5143959941368677",
+      "pred_coverage": "1.0"
+    }
+  ]
+}

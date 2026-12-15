@@ -1,0 +1,158 @@
+{
+  "source": {
+    "path": "results/observed/final_category_metrics.csv",
+    "sha256": "cc41154dc41c49c98fe3b46e5c12bd148b2d33ce748eda9b4b8be917bb16002b"
+  },
+  "splits": {
+    "dev": {
+      "instances": 870,
+      "median_category_instances": 4.0,
+      "categories_at_most_10_instances": 82,
+      "reserved_instances": 88,
+      "reserved_categories": [
+        {
+          "id": 142,
+          "name": "bowl",
+          "instances": 23,
+          "videos": 20
+        },
+        {
+          "id": 196,
+          "name": "car_(automobile)",
+          "instances": 13,
+          "videos": 6
+        },
+        {
+          "id": 173,
+          "name": "cabinet",
+          "instances": 11,
+          "videos": 8
+        },
+        {
+          "id": 181,
+          "name": "camera",
+          "instances": 11,
+          "videos": 4
+        },
+        {
+          "id": 600,
+          "name": "koala",
+          "instances": 8,
+          "videos": 7
+        },
+        {
+          "id": 675,
+          "name": "microphone",
+          "instances": 8,
+          "videos": 5
+        },
+        {
+          "id": 784,
+          "name": "pillow",
+          "instances": 6,
+          "videos": 5
+        },
+        {
+          "id": 346,
+          "name": "dog",
+          "instances": 4,
+          "videos": 4
+        },
+        {
+          "id": 1095,
+          "name": "towel",
+          "instances": 3,
+          "videos": 3
+        },
+        {
+          "id": 1097,
+          "name": "toy",
+          "instances": 1,
+          "videos": 1
+        }
+      ],
+      "reserved_AP": {
+        "dino": 0.10689478581756884,
+        "clip_context": 0.10681812620674616,
+        "clip_masked": 0.17773636844548418,
+        "clip_adapted": 0.17927875347058514
+      },
+      "scope": "Reserved from labeled adaptation; pretraining exposure unknown. Per-class video counts overlap and must not be summed as unique videos."
+    },
+    "holdout": {
+      "instances": 982,
+      "median_category_instances": 5.0,
+      "categories_at_most_10_instances": 82,
+      "reserved_instances": 58,
+      "reserved_categories": [
+        {
+          "id": 142,
+          "name": "bowl",
+          "instances": 19,
+          "videos": 13
+        },
+        {
+          "id": 1097,
+          "name": "toy",
+          "instances": 10,
+          "videos": 6
+        },
+        {
+          "id": 196,
+          "name": "car_(automobile)",
+          "instances": 6,
+          "videos": 5
+        },
+        {
+          "id": 600,
+          "name": "koala",
+          "instances": 6,
+          "videos": 5
+        },
+        {
+          "id": 1095,
+          "name": "towel",
+          "instances": 5,
+          "videos": 5
+        },
+        {
+          "id": 173,
+          "name": "cabinet",
+          "instances": 4,
+          "videos": 4
+        },
+        {
+          "id": 181,
+          "name": "camera",
+          "instances": 3,
+          "videos": 2
+        },
+        {
+          "id": 346,
+          "name": "dog",
+          "instances": 3,
+          "videos": 3
+        },
+        {
+          "id": 675,
+          "name": "microphone",
+          "instances": 1,
+          "videos": 1
+        },
+        {
+          "id": 784,
+          "name": "pillow",
+          "instances": 1,
+          "videos": 1
+        }
+      ],
+      "reserved_AP": {
+        "dino": 0.19132426737495709,
+        "clip_context": 0.16241324604461851,
+        "clip_masked": 0.22686993699369934,
+        "clip_adapted": 0.22741229464561358
+      },
+      "scope": "Reserved from labeled adaptation; pretraining exposure unknown. Per-class video counts overlap and must not be summed as unique videos."
+    }
+  }
+}

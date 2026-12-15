@@ -1,0 +1,644 @@
+{
+  "video_id": 606,
+  "frame_index": 8,
+  "scope": "Final trajectory labels on identical stored masks/IDs; no original image; adapted CLIP pending",
+  "categories": [
+    {
+      "id": 773,
+      "name": "person",
+      "partition": 0
+    },
+    {
+      "id": 107,
+      "name": "bird",
+      "partition": 0
+    },
+    {
+      "id": 346,
+      "name": "dog",
+      "partition": 0
+    },
+    {
+      "id": 213,
+      "name": "cat",
+      "partition": 0
+    },
+    {
+      "id": 427,
+      "name": "fish",
+      "partition": 1
+    },
+    {
+      "id": 961,
+      "name": "snake",
+      "partition": 2
+    },
+    {
+      "id": 723,
+      "name": "octopus_(animal)",
+      "partition": 2
+    },
+    {
+      "id": 544,
+      "name": "hippopotamus",
+      "partition": 2
+    },
+    {
+      "id": 600,
+      "name": "koala",
+      "partition": 2
+    },
+    {
+      "id": 489,
+      "name": "gorilla",
+      "partition": 2
+    },
+    {
+      "id": 1149,
+      "name": "walrus",
+      "partition": 2
+    },
+    {
+      "id": 357,
+      "name": "dragonfly",
+      "partition": 2
+    },
+    {
+      "id": 90,
+      "name": "beetle",
+      "partition": 2
+    },
+    {
+      "id": 415,
+      "name": "ferret",
+      "partition": 2
+    },
+    {
+      "id": 1182,
+      "name": "wolf",
+      "partition": 2
+    },
+    {
+      "id": 224,
+      "name": "chair",
+      "partition": 0
+    },
+    {
+      "id": 1044,
+      "name": "table",
+      "partition": 1
+    },
+    {
+      "id": 970,
+      "name": "sofa",
+      "partition": 0
+    },
+    {
+      "id": 331,
+      "name": "desk",
+      "partition": 1
+    },
+    {
+      "id": 173,
+      "name": "cabinet",
+      "partition": 1
+    },
+    {
+      "id": 317,
+      "name": "curtain",
+      "partition": 1
+    },
+    {
+      "id": 784,
+      "name": "pillow",
+      "partition": 1
+    },
+    {
+      "id": 84,
+      "name": "bed",
+      "partition": 0
+    },
+    {
+      "id": 359,
+      "name": "drawer",
+      "partition": 1
+    },
+    {
+      "id": 352,
+      "name": "doorknob",
+      "partition": 1
+    },
+    {
+      "id": 1146,
+      "name": "wall_socket",
+      "partition": 1
+    },
+    {
+      "id": 438,
+      "name": "flowerpot",
+      "partition": 0
+    },
+    {
+      "id": 497,
+      "name": "green_plants_(potted_plants)",
+      "partition": 3
+    },
+    {
+      "id": 744,
+      "name": "painting",
+      "partition": 1
+    },
+    {
+      "id": 948,
+      "name": "sink",
+      "partition": 0
+    },
+    {
+      "id": 860,
+      "name": "refrigerator",
+      "partition": 0
+    },
+    {
+      "id": 22,
+      "name": "armchair",
+      "partition": 1
+    },
+    {
+      "id": 1009,
+      "name": "stool",
+      "partition": 1
+    },
+    {
+      "id": 1128,
+      "name": "vase",
+      "partition": 0
+    },
+    {
+      "id": 1172,
+      "name": "whiteboard",
+      "partition": 3
+    },
+    {
+      "id": 135,
+      "name": "bottle",
+      "partition": 0
+    },
+    {
+      "id": 145,
+      "name": "box",
+      "partition": 1
+    },
+    {
+      "id": 598,
+      "name": "knife",
+      "partition": 0
+    },
+    {
+      "id": 142,
+      "name": "bowl",
+      "partition": 0
+    },
+    {
+      "id": 156,
+      "name": "bucket",
+      "partition": 1
+    },
+    {
+      "id": 796,
+      "name": "plate",
+      "partition": 1
+    },
+    {
+      "id": 314,
+      "name": "cup",
+      "partition": 0
+    },
+    {
+      "id": 746,
+      "name": "pan_(for_cooking)",
+      "partition": 1
+    },
+    {
+      "id": 248,
+      "name": "chopping_board",
+      "partition": 1
+    },
+    {
+      "id": 475,
+      "name": "glass_(drink_container)",
+      "partition": 1
+    },
+    {
+      "id": 379,
+      "name": "dustpan",
+      "partition": 2
+    },
+    {
+      "id": 413,
+      "name": "faucet",
+      "partition": 1
+    },
+    {
+      "id": 988,
+      "name": "spoon",
+      "partition": 0
+    },
+    {
+      "id": 903,
+      "name": "scissors",
+      "partition": 0
+    },
+    {
+      "id": 1095,
+      "name": "towel",
+      "partition": 1
+    },
+    {
+      "id": 65,
+      "name": "basket",
+      "partition": 1
+    },
+    {
+      "id": 795,
+      "name": "plastic_bag",
+      "partition": 1
+    },
+    {
+      "id": 1103,
+      "name": "trash_can",
+      "partition": 1
+    },
+    {
+      "id": 675,
+      "name": "microphone",
+      "partition": 1
+    },
+    {
+      "id": 219,
+      "name": "cellular_telephone",
+      "partition": 0
+    },
+    {
+      "id": 398,
+      "name": "electric_drill",
+      "partition": 3
+    },
+    {
+      "id": 282,
+      "name": "computer_keyboard",
+      "partition": 0
+    },
+    {
+      "id": 688,
+      "name": "monitor_(computer_equipment)",
+      "partition": 1
+    },
+    {
+      "id": 181,
+      "name": "camera",
+      "partition": 1
+    },
+    {
+      "id": 384,
+      "name": "earphone",
+      "partition": 1
+    },
+    {
+      "id": 695,
+      "name": "mouse_(computer_equipment)",
+      "partition": 0
+    },
+    {
+      "id": 924,
+      "name": "shaver_(electric)",
+      "partition": 2
+    },
+    {
+      "id": 412,
+      "name": "fan",
+      "partition": 1
+    },
+    {
+      "id": 467,
+      "name": "gas_stove",
+      "partition": 3
+    },
+    {
+      "id": 522,
+      "name": "handsaw",
+      "partition": 2
+    },
+    {
+      "id": 766,
+      "name": "pencil",
+      "partition": 1
+    },
+    {
+      "id": 48,
+      "name": "ballpoint_pen",
+      "partition": 3
+    },
+    {
+      "id": 1112,
+      "name": "trousers",
+      "partition": 1
+    },
+    {
+      "id": 527,
+      "name": "hat",
+      "partition": 1
+    },
+    {
+      "id": 932,
+      "name": "shoe",
+      "partition": 1
+    },
+    {
+      "id": 1153,
+      "name": "watch",
+      "partition": 1
+    },
+    {
+      "id": 981,
+      "name": "spectacles",
+      "partition": 1
+    },
+    {
+      "id": 479,
+      "name": "glove",
+      "partition": 1
+    },
+    {
+      "id": 361,
+      "name": "dress",
+      "partition": 1
+    },
+    {
+      "id": 1033,
+      "name": "sweater",
+      "partition": 1
+    },
+    {
+      "id": 572,
+      "name": "jacket",
+      "partition": 1
+    },
+    {
+      "id": 38,
+      "name": "backpack",
+      "partition": 0
+    },
+    {
+      "id": 968,
+      "name": "sock",
+      "partition": 1
+    },
+    {
+      "id": 266,
+      "name": "coat",
+      "partition": 1
+    },
+    {
+      "id": 196,
+      "name": "car_(automobile)",
+      "partition": 0
+    },
+    {
+      "id": 1114,
+      "name": "truck",
+      "partition": 0
+    },
+    {
+      "id": 1167,
+      "name": "wheel",
+      "partition": 1
+    },
+    {
+      "id": 857,
+      "name": "rearview_mirror",
+      "partition": 1
+    },
+    {
+      "id": 613,
+      "name": "lawn_mower",
+      "partition": 2
+    },
+    {
+      "id": 123,
+      "name": "boat",
+      "partition": 0
+    },
+    {
+      "id": 532,
+      "name": "headlight",
+      "partition": 1
+    },
+    {
+      "id": 621,
+      "name": "license_plate",
+      "partition": 1
+    },
+    {
+      "id": 1015,
+      "name": "streetlight",
+      "partition": 1
+    },
+    {
+      "id": 366,
+      "name": "drone",
+      "partition": 2
+    },
+    {
+      "id": 130,
+      "name": "book",
+      "partition": 0
+    },
+    {
+      "id": 1097,
+      "name": "toy",
+      "partition": 1
+    },
+    {
+      "id": 237,
+      "name": "chessboard",
+      "partition": 2
+    },
+    {
+      "id": 56,
+      "name": "barbell",
+      "partition": 2
+    },
+    {
+      "id": 45,
+      "name": "ball",
+      "partition": 0
+    },
+    {
+      "id": 368,
+      "name": "drum_(musical_instrument)",
+      "partition": 1
+    },
+    {
+      "id": 747,
+      "name": "papaya",
+      "partition": 2
+    },
+    {
+      "id": 490,
+      "name": "gourd",
+      "partition": 2
+    },
+    {
+      "id": 416,
+      "name": "fig_(fruit)",
+      "partition": 2
+    },
+    {
+      "id": 888,
+      "name": "salmon_(food)",
+      "partition": 2
+    },
+    {
+      "id": 604,
+      "name": "lamb-chop",
+      "partition": 2
+    }
+  ],
+  "tracks": [
+    {
+      "track_id": 1,
+      "mask": {
+        "size": [
+          720,
+          1280
+        ],
+        "counts": "Sfk;2[f06M2N2N2N3M2N2N2N2N2N2N2N3M2N2N3M2N3M3M3M3U[O[Ned0k1M3M7I3M3M5K4L3M2N3M2N2N4L4L5K2N2N3M1O2N2N2N1O1O1O1O1O001O1O001O001O001O001O1O001O001O00001O1O001O00001O1O001O001O1O1O001O001O001O001O001O001O001O001O1O1O001O001O00001O00001O001O001O00001O00001O000000fLg^O]1Ya0aNj^O^1Va0^Nn^Oc1Qa0[NR_Od1n`0ZNU_Oe1k`0YNY_Oe1g`0VN`_Oh1e`0TM[@l2ha0L4L2N001O2N1O1O4M1N2N1O2N1O1O3M2N1O2N3M3M2N1O2N2N1O3M1O2N3M3M1O1O2N1O2N2N1O2N2N2N2O1N2M3N2N2N4LhVQ6MWinIOhYO7Pf0:J4L4N3M3M6^[OTOTc0U1W\\O^Obc0l1L1O1O2N1O1O001O1O001O1O001O001O001O1O001O001O00001O000000001O000000001O0000000000O100O1O1O12N;E=C9G6J8H3M2N2N4L3M3M1O001O0000000000O10000O100O1O1O1O100O100O1N2O1O100O100O1O1O1O100O1O1O1O1N2O100O100N2N2O1O1O1O1N2O1O1N2O1N2N2O1O1N2N2N2N2O1N2O1M3N2N2M3N2N2N2O1N2M3N2N2N2M3L4O1N2N2N2M3N2O1N2N2O1N2N2O1O1M3O1N2N2N2O1O1N2N2N2L4L4M3M3M3L4K5NR[]2"
+      },
+      "labels": {
+        "dino": 773,
+        "clip_context": 747,
+        "clip_masked": 773
+      }
+    },
+    {
+      "track_id": 2,
+      "mask": {
+        "size": [
+          720,
+          1280
+        ],
+        "counts": "341Rf04nYOLRf04nYOLRf045O1000000O10000O100000000000000000000000000000000000000000O11O00000000000001O0`f0OaYO000O1000000000001O001O000000O1O1000000000000000000000000000000000000000000000001O000000000000O100000001O0000O100000001O000000000000O10000001O000000000000Qj2OnUM2N200000000001O11N01O000000000000000O100O100000000001O1O0000000000N2000000000000000000000000000000000000000000000001O0000Qj20oUM000O2N1000O1O100000000000000000000000000000000001OO100000000000000000000000001O00O10000000000000000000000000000000000000000000001OO10000000000000000000000000XFOdC002G12Oa8O[36SD_1O^N1LS81e3d2TL\\Mj3l2PLTMm3X3jKhLm3h3lKXLm3S4oKmKk3`4nK`Kk3j4RLVKf3V5bEjJ`60i3a5TL`Jh3g5ULYJh3k5WLUJf3R6VLnIg3Y6ULgIi3]6ULcIg3f6TLZIj3j6TLVIj3o6TLPIh3W7ULiHj3]7QLcHj3d7TL\\Hj3h7TLXHi3m7ULTHh3P8VLPHh3U8ULlGi3X8TLhGk3Z8TLfGk3]8SLcGh3d8VL\\Gg3k8TLVGi3Q9SLoFl3T9RLlFk3Y9TLeFk3^9TLaFk3c9SL]Fk3f9TLZFj3j9TLVFi3o9ULRFh3Q:WLPFf3U:WLkEf3Z:XLfEg3\\:XLdEg3^:XLbEf3a:YL_Ed3e:[L[Ec3h:\\LXEc3k:[LUEd3n:ZLREd3Q;[LoDa3W;]LiDa3Z;^LfD`3];_LcD`3_;_LaD`3a;_L_D_3d;`L\\D_3f;`LZD^3j;`LVD]3o;aLQD]3R<bLnC\\3U<cLkCZ3Y<eLgCZ3[<eLeCZ3]<eLcCZ3^<fLbCX3a<gL_CX3c<gL]CX3e<gL[CX3h<fLXCW3l<hLTCV3o<iLQCU3Q=kLoBS3T=lLlBS3V=lLjBS3W=mLiBR3Y=mLgBR3[=mLeBQ3]=oLcBP3_=oLaBP3a=oL_Bm2f=RMZBm2j=PMVBn2m=QMSBm2o=SMQBl2Q>SMoAk2S>UMmAi2V>VMjAh2Y>WMgAh2Z>XMfAc2_>]MaA_2d>`M\\AZ2k>eMUAV2P?jMPAT2S?kMl@S2W?mMh@R2[?mMe@P2_?oMa@o1a?QN_@n1c?QN]@k1g?UNY@i1j?VNV@h1m?WNU@f1l?ZNT@e1n?ZNR@e1o?[NQ@d1Q`0[No_Od1R`0\\Nn_Oc1T`0\\Nl_Oc1U`0]Nk_Ob1V`0^Nh_Oc1Y`0]Ng_Ob1[`0]Ne_Ob1\\`0^Nd_Oa1^`0^Nb_Oa1_`0_Na_Oa1_`0_Na_O`1a`0_N__Oa1a`0_N__Oa1b`0^N^_Oa1d`0^N\\_Ob1d`0^N\\_Ob1d`0^N\\_Oa1f`0^N\\_O`1d`0`N\\_O_1e`0aN[_O_1e`0aN[_O_1f`0`NZ_O_1g`0aNY_O_1g`0aNY_O^1h`0bNX_O^1i`0aNW_O^1j`0bNV_O^1j`0bNV_O]1k`0cNU_O]1l`0bNT_O^1l`0bNT_O]1m`0cNS_O]1m`0cNS_O]1n`0bNR_O^1n`0bNR_O]1o`0cNQ_O]1Pa0bNP_O^1Pa0bNP_O^1Pa0bNP_O]1Qa0cNo^O]1Ra0bNo^O]1Qa0cNn^O^1Ra0bNn^O^1Ra0bNn^O^1Ra0bNn^O^1Ra0bNn^O^1Sa0aNl^O`1Ta0`Nk^Oa1Ua0_Nk^Oa1Ua0_Nk^Oa1Ua0_Nk^Oa1Ua0_Nk^Oa1Ua0_Nk^Oa1Ua0_Nk^Oa1Va0^Nj^Ob1Va0^Nj^Ob1Va0^Nj^Oc1Ua0]Nl^Ob1Ta0^Nm^Oa1Sa0_Nm^Ob1Ra0^Nn^Ob1Ra0^Nn^Ob1Ra0^Nn^Ob1Ra0^Nn^Ob1Ra0^Nn^Oc1Qa0]No^Oc1Qa0]No^Od1Pa0\\NP_Od1Pa0\\NP_Oe1o`0[NQ_Of1n`0ZNQ_Oh1m`0YNT_Of1l`0ZNT_Og1k`0YNU_Oh1j`0XNV_Oh1j`0XNV_Oi1i`0WNW_Oi1i`0WNW_Oj1h`0VNX_Ok1g`0UNY_Ok1f`0VNZ_Ok1e`0UN[_Ok1e`0UN[_Ok1e`0UN[_Ok1e`0UN[_Ok1d`0VN\\_Oj1d`0VN\\_Oj1d`0VN\\_Oj1c`0WN\\_Ok1c`0UN]_Ok1c`0UN\\_Ol1d`0TN\\_Om1b`0TN^_Ol1b`0TN^_Ol1b`0TN^_Om1a`0SN__Om1``0TN`_Ol1``0TNa_Ok1_`0UNb_Oj1]`0WNc_Oi1]`0WNc_Oi1]`0WNc_Oi1\\`0XNd_Oh1\\`0XNd_Oh1\\`0XNd_Oh1[`0YNe_Og1Z`0YNg_Og1Y`0ZNf_Of1Z`0ZNf_Of1Y`0[Ng_Oe1Y`0[Nf_Of1Y`0[Ng_Oe1Y`0[Ng_Of1X`0ZNh_Of1W`0[Ni_Oe1W`0[Ni_Oe1W`0[Nj_Od1U`0]Nk_Oc1U`0]Nk_Oc1U`0\\Nl_Oe1R`0\\Nn_Od1R`0\\Nn_Od1Q`0]No_Oc1P`0_No_Ob1P`0^NP@b1o?_No_Oc1Q`0]No_Oc1Q`0]No_Od1o?]NQ@c1o?]NQ@c1n?^NR@c1m?]NS@c1l?^NT@b1k?_NU@b1j?^NV@b1i?_NW@b1h?^NX@b1h?^NZ@a1d?`N\\@a1c?_N]@a1b?`N^@a1a?_N_@b1_?_Na@a1^?`Nb@a1\\?`Nb@c1]?]Nc@d1[?\\Nf@d1X?_Ng@b1W?_Nk@`1S?aNm@_1R?bNn@_1P?bNQA^1n>bNSA]1l>dNUA\\1i>eNYAZ1e>fN^AY1`>hNbAW1\\>jNfAU1X>lNiAU1U>kNmAT1Q>mNPBS1n=nNTBR1i=oN\\Bm0a=UOaBk0]=UOfBk0V=VOnBi0n<YORCh0j<ZOXCg0d<ZO^Cj0[<WOfCk0V<VOlCR1i;oNYDT1`;nNdDR1V;POlDQ1P;POSER1f:PO\\E[L[Nc4S<ROhEQ1S:QOoEP1l9SOUFn0f9TO`Fi0\\9XOfFh0W9YOkFl0m8UOVGk0e8WOaGf0\\8YOgGg0S8]OQHd0i7]O[Hc0^7@dH`0X7BkH>Q7CQI>j6DXI<e6E^I>X6FkI;n5HTJ:e5I^J9[5IiJ5R5NPK3j40XKOd44^KL^46fKHU4;lKFP4<QLEj3>WLC`3d0`LBX3`0jL@R3b0oL_Oj2jJPIh5W4Ba2e0`M]O[2e0gMZOR2l0oMVOk1n0UNWOc1k0^N^Oo0k0ROYOd0k0]OCNd03ABd0>GPO`0P1FaNc0`1@XNd0h1DgMe0Y2ARM]HcNW8\\4HaKVHOJ1O07O^8a4V9001O1O001O00001O00001O001N101O0010O0001O001O1O001O1O1O1O001O1O001O00001O0000001O001O0O2O00010O00001O00001N10001O00001O000010O000001O00000000001O000000000000000000001O0O11O00000000000000O100001O0001O000000000000000000001O00000000001O00000000004L000O2O2OO01O1O2N1O2M3N001O1O1O100O1O4L1O1N2O100O002N1O1O002N1O1N200O001O001O001N2O0e@oHW?U701O100O1O1O1O1N2O1O2N001O100O1O1O1O1ZAYHa>h7]AZHb>k7O1O001O001O2N1O1O1O1O1O001O1O1O1O1O1O1O004L001O1O001O1O1O1O001O001O1O1O1O001O1N110O001O00001O001O1O001O001O001O1O001O001O001O00001O0000001O0000001O001O0000001O00001O001O00000000000000001O000000000000000000000000000O1000000001O0000000000000000000000000O100000000000000000000000O1000000001O00O01O100O1000000O101O00000000000000000O100000000O10000000000000000O1000000O10000O1000000O10000000000O100O100000000O1000000O100O100O10000O10000000000O01000O2O000O1O10O0100O10000O101N100O1O100O100O100O1O1O1O1O1N2O1O1O100O1O1N2N2O1O1O1N2O1O1O1M3O1M3M3N2J6M3M3M3K5K5L4L4H8M3O1O1O1O1O1O1N200O1O1O1O1O1O1M3O10000O100O1N200O1O1O1N2O1N200O1O100O100O100O10000O1O1O1O1O1N2O1O1N200LY^O^Kha0a44O1O1O1O1O1O100O2K4N2N2O1O1K5M3O1N2O1K5N2N2O1N2N2N2O001O1O2M2O1O1O1M3N2N2O1O1KV\\OcMkc0Z26HP\\OPNRd0n19O1N2O1O1M300O1M3N2O1N2K5O1M3J6M3M3L4J6M3L4N2N200O1000000N200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000O11O00000000000000000000000000000000001O0000000000000000000000O1000000000000"
+      },
+      "labels": {
+        "dino": 237,
+        "clip_context": 747,
+        "clip_masked": 248
+      }
+    },
+    {
+      "track_id": 3,
+      "mask": {
+        "size": [
+          720,
+          1280
+        ],
+        "counts": "U^f>4Yf07E:D<VOi0C>M2N2N3M2N3M2N2N2N1O2N1O2N2N2N2N1O2N3M1O2N1O2N1O3M3M3M1O1O2N2N2N2N1O1O1O2N1O2N2N1O3M2N1O2N3M3M2N1O2N2N1O4L2N1O1O3M4L3M1O2N2N1O2N1O001O1O2N1O001O2N2N1O1O1O1O1O1O1O1O1O1O00001O00001O1O002N1O1O001O2N1O1O1O1O1O1O1O1O1O001O1O3M1O2N2N001O1O1O2N1O1O1O2N2N001O1O1O1O1O1O1O1O1O001O1O1O1O1O1O1O1O1O1O001O1O001O001O001O001O1O001O001O1O001O001O001O00001O001O00001O001O1O001O1O001O000000001O0000001O000000000000000000000000001O000000000000O1000000000000000000000000000000000000O10000000000O100000000000000000000O100000000O1O1000000O100O10000000000000000O1000000000000O1000000000000000000000000O10000000000000000O4M1O2N1O1O1N4M1O2M2O1O2N1O2N1O2M2O2M3N1O2M5L8YIo@_5`?eISAT6i?L2N3M1O2N0O2O1N101O2M2O1N2O1N101O0O1O2O0O101N100O2N1O1O2N1O2N1O101N1N2O2N1O1O1O2N1N3N3K5M4K7H6K6I:G7G8H9H8G7K6CU[OhNUe0l0`Qn4"
+      },
+      "labels": {
+        "dino": 379,
+        "clip_context": 747,
+        "clip_masked": 747
+      }
+    },
+    {
+      "track_id": 5,
+      "mask": {
+        "size": [
+          720,
+          1280
+        ],
+        "counts": "hQQ6231de0c1hNk0ZOe0]O7K5H9D;G:G9H9G9F8G;H5L5I9H6I7K5J6J6I5M5K4M4K4L4L4L4K6J5K6K5K3M4L4K4M4L4L3M4L5K5K2O2M3M3M3M4L3L5L4L3N1O2M3M3M4M2M3M4L4L3N1N2O2M2O2N3L3N2L4N2N1N3N1N3N2M3M3N2L4M4M1N3N2K4M4M3K4M4L4H7M4M2M4L4M2N3M3M2N3N2N100O2N1O1O2N1O2NgLmIVC3e2o5j2kIf1h0YK\\5Q3lIg1h0WK\\5^:nITC`0^2`5g:`JXE`5h:aJWE^5S3PJ`JO_40RN0eMd0W2\\5S3TJPOLQN0eMf0U2Y5V3UJoNLQN0eMg0T2X5W3UJkLMA2c0OdMf0V2V5W3VJnK2RO6EDR17V1LdMg0W2S5e2TJ_K5P16oN1IEQ17UOHFOR11]O2Ah0Y2Q5X3XJ^JLZ1:SO4HBS18`0HkN0@j0W2R5]3WJdK5UO4S1J=KbNh0h1R5^3YJbKOdN0>ME1N30M8OQ152LmNOJ001a00^O2N;]2]5]3YJaJMHOg01XO1<NE1O10O7OQ15QOKH0g01_O0I000b00^O1O105\\2b5^3ZJ`JMHO<0J1I1<NE1O10O7O60:6AJI1;0J010I001a0O@0O1O10N206Od1j5n3ZJ`JMHOg01XO1<NE1O10O7OQ15QOKH0g01_O0H11Og01YO0O61J0N21i1h5n3[J`JMHOg00YO2;NE1O10O7OQ152LmN5JJf02YO0O60K0N22NMh1i5R4[JgKOnN0B0NO80c0O_O5i0LRON55e0NROe00@g1`5T4\\JYKLWO321C47JMN32O1234K61_OO;3JLL16OK6Mm0e1e4U4]JcJLJ5KK:111B85KNK0OO30ON1934KFO;3CN200OO35OJ02N0106Nn0d1b4W4]JmJO^OM6210F63IO012O0334K61O1EOJ02N10O6Oo0c1a4X4^JZLLoM7d0K\\O2315L510OFOJ1O0:OIV1_1`4Y4]JcL4dNLVO1j0N42YO<C1`1U5Y4\\JhKNUO7OI@132h0N63WO2A03;_1S5Z4]JhKOTO1VO3i0L@140h0054VO0C031K2c1\\5Z4]JhKOTO7OI@051g0053VO2CN52H1e1]5Z4\\JcL7VNK1N;342XO0DO4;]1U5o6eJgGGL51LX15_OKVO4;0CO88[1X5m5^J_HNg0:@JJ25K1O;0J71IO1F5;0CN;7Z1X5Z4]JiJ0ZO0O151JOf0:^OKL11I0150<0EOI86HL1NO62K50I0017NL>5X1Z5m5_J]HOf04YO071J26JV17QOHM3G40K54JL>6Y1Z5k6_JcG021L2f13ROMWO11M25IKa04Z1\\5\\5^JXI0;1^OOL0O10OO27Ng00^O2B13M01`02_OM030M0355;J^1`5W5^JXI0;1^OOL0O100O07O00<0D0J2N01O106OO2JO0100O16OJ1<NE0P2`5n3_JoJ0UO0;0J061IOL1N010O01O114OL0;0J0J1O1000O1O10O1O10O0100O11M12O0;OE0P2`5n3_JUK0ZO0J052JNL1N0010O7O60E0`00_O2N010000N20O1O2N01O11N02M12N2e2]5Z3_JUK0ZO0:2D0J0KO7O60E0e02XO011N1=LD>1O0EO3d2\\5[3aJRKO^O055FMH0N0o01F3[O5:6EO1Hc2X5\\3bJoJOB0BN10473MGOOO<O086N^O71C5h0JZOO0161G^2a5`3bJXJN1OO3IO0061KN00671MINOO002N02OO58KG20O1O1O10;0D61I<0D10O0160H_2`5`3bJYJM;1N2_OO1O662NHNOO1O60496N_O61B63H<0D10O025b2Y5\\3aJfK0[N1<3NLJO30003:8K_O896L_OJN26c2Y5m1`JhL0`06dNKN11N;3WO2f0L^O=7CG52M40O3`2Z5k1aJaKOS10XO1l05UOJO11O:2XO2f0M\\O1NO149LG52L421N`2^5i1bJ`KOS1OYO2k00gN0?N0000J052D0f0O[O00O02:OE52K54OMa2_5h1aJ`K1c1OE4GJ_O0J052C1m0OSOO2280F24L413N^2a5g1bJ_K1c1MF6GI:9BMWON87KE50m2a5`0`JoL7W2O_O3]NMVO0:5ME\\3`50_J_L2f01XO0l25UMJV29QNF1OJ8MO96ND\\3a5I^JgL2N0g01XO0`1McN061`01XO011OMi01;;SOE1OJ8MK1N8<JCO2`3`50^JaL1f00YO0k21TM010U29QNE7>MOLC[3b5[4_J`J9\\N3CO`3W5S4]JPI0J0_O1I1O02Nf02YO00O;<^3V5j3]JdH000<000^O00100O10O1Ob00^O1O10O;2C10N9NW3d5Z1\\JaL000nN1O0<O01_OO02N01O10000O0070I002OO1O62H0011M2000V3d5e4\\JZH1;O01_OO02N0106O<O_O002OO1O53H10O2M20\\3e5^4[J[H0R11lN3IM315O<0^OO170J4?a3U5o5[J_F6NN3L=5^O>0Oe3T5`2[JRJO]23aMOK51O5K1OL6L>O0g3S5^2[JSJ0\\1OPO0C2KN01050LNO3OO10O1006N=O0g3S5_2ZJSJO]10nN1C2LNM2241KM09N00K7MS1f3^4c5YJkF3NOMO33k0OSOW1e3^4k5ZJQGN>4SOMN61J0O0;d3]5V5WJ]G0O3;Mb01nNO061J55JMb3h5e4VJUH0J0O35MG0Q11nNO025N14LM`3i5e4VJUH0430Mb01SO1=OAO_3l5d4TJVH056KJf00UO0\\4l5j4ZJPGL`00R4k5T3TJjG1>026IJH1m00T4j5S3UJkG09NI3?5CHM300m00T4k5R3TJ^H0O5I0d0NR4i5W3RJoH6ROJK5k00Q4k5W3PJ^H0K1C16NK6h0JWO3ONc01^ONm3P6_OPJX10nK0K1C10O1O03MNj01WO10Oa01@Mm3P6TOPJVM1O0KO1050]10^N0b10iN0D10O10O100O01O03NMi02WO1O0b00_OOm3o5_OPJ_20VJ10O1O06g0LWO1O0b0Ob3o5YOoI`22TJ01O64d0KVO9`0Gb3R6X5XJeFH43i0LTO6e4k5b4[JhFE52h0MTO70H20X4R6TOnIVN0Y28QLK1O61KN1Oa01^O7OJ1OZ4Q6m4[JhFE61KMh01YO6OJ1OX4S6W2nIRL<hMEi04nNL\\4R6R2nIRL9UOH]N0Y4Q6S2SJmK3\\OH\\N0W4S6S2VJmKHdMOi1O]N1V4S6S2VJiKLgMLk1M\\N2V4S6S2VJiKJgM0T2MX2T6T2UJhKJiM0c6Q6LUJfKKlMMNO9N00m00^3V6Z1jIbJ;BFn16RNLNO3OO02ON1n0OSO2`4T6[1jIbJ;BEP26PNMNO9NJ7a0IE1I8Y4n5b1kIbJ9h1HkM4<34M@9X4g5a1nIcJ6j1GjM0O02N5<5d0k3X56nIoKMEM1152HO3O0OO3O0T2MnM101N01O6<1f0o3U55PJeKH2;OG41IO2000O11Mj10]N0J101N01O6<Oh0Q4S56nImK3HI45KK0O020M[20eM3OO007;0g0o3U5k0PJoJJ64KK6O^27[MK5;4c0n3X5j0hInJ=5LMG7O[2a0_ML90D3Y4i5m0UJmJMOF7OZ27]M211e0H\\OO02N0_4W6g0iIjJ62ONJ206OY21`M1Ob0g0\\OB0I0^4Y6g0hIiJ66MJM3N60Y22^M2051Oj5S6@lImJLIOR3`0QMBh5W6_OjIVKKc2`0SM@g5\\6\\OeIgJ1g3<`2n5ROdIiJ1e37YLKW6Y6R3kITMV6k2jIVMW6i2hIWMY6h2hIXMX6:aIkI0@0\\12`N1^6]6;`IbK8S4Y6:_IbK9S4Y6;^IaK8V4Z66dI\\KKQN7\\6[67_I[I18ML0[12cN60HX6d6c2\\IVG2M1^6b6i2]IWMd6Y9100O2O001N101N2N1O2N2O0O2N1O2N2O0O2N2N2N2O1N2N2N2N2O0O3L4M2N3M3N2L4M3M3VB\\Gc=j8O6H<D6K5J4M8G6K5J4M4K7J6H7J6J7I4M4K5K4M2N6H8I6I7I6L4J5K6K4K5M5H6I9H6K5J6K8H4M6H5M9D9F>C>B8I9E=Bb0_O>C<D>POk[OgN[cR?"
+      },
+      "labels": {
+        "dino": 544,
+        "clip_context": 747,
+        "clip_masked": 747
+      }
+    },
+    {
+      "track_id": 6,
+      "mask": {
+        "size": [
+          720,
+          1280
+        ],
+        "counts": "coj;2[f06M1O2N2N2N3M2N2N2N2N3M2N3M2N2N3M2N2N3M3M3M6J3M3M5K4L5K3M4L2N2N3M2N4L3M6J3M2N3M2N2N2N1O1O1O1O1O1O1O1O001O1O001O001O001O1O001O001O00001O001O001O001O001O001O1O1O001O001O001O1O001O001O00001O001O1O001O1O1O001O0000001O001O00001O001O00001O001O000000cLi^Oa1Wa0^Nk^Ob1Ta0]Nm^Oc1Sa0[NQ_Oc1o`0[NT_Od1l`0ZNW_Oe1i`0ZNY_Of1f`0TNb_Oj1^`0[MQ_OBT1Q3Sb0N2N1O4L2N2O0O1O2N4L2N1O1O1O1O2O2M1O3M3M2N2N1O2N2N1O2N2N6J1O1O100O2N2N1O2N1O2N1O2N2N2N2N2N1O2N3M4LPfm5MoYRJ:J5K2N1O1O3M2N3M5K8\\[OPOXc0S1S\\OdN6f0`c0P2N2N1O2N1O1O001O1O001O1O1O001O001O001O001O1O000000001O000000001O000000001OO1000000O1001O0000003M>B8_]OoKSb0`4G6J2N3M2N6b^OkJUa0]5K00000000000000000000O100O1O100O100O1N2O100O100O1O1O1O1O100O1O1O1O100O1O1O1O1O1O1O100O1O1MU^OaKka0^44O100O1N2O1O1O1N2N2N2N2O1O1N2N2N2O1O1N2N2M3N2M3N2N2N2N2O1N2N2M3M3M3O1O1N2M3N2M3M3N2N2O1N2O1O1N2N2N2N2O1N2O1N2N2N2N2O1N2K5L4N2L4L4N2L4M6HRn[2"
+      },
+      "labels": {
+        "dino": 773,
+        "clip_context": 747,
+        "clip_masked": 766
+      }
+    },
+    {
+      "track_id": 8,
+      "mask": {
+        "size": [
+          720,
+          1280
+        ],
+        "counts": "`^a`02^f0;E3M4L2N1O1O1O1O1O2N3M3M2N5K2N3M2N2N2N1O1O2N1O1O1O1O1O1O1O1O001O1O1O2N1O3M4L1O1O001O2N1O1O1O1O1O1O001O001O1O001O1O001O1O002N1O2N1O4L4L2N1O1O001O001O1O1O1O2N2N1O1O2N1O2N001O0h]OnKRb0S4l]OoKSb0Q4l]OQLSb0Z4L001O001O1O1O1O1O1O001O001O001O1O1O1O1O001O1O001O001O001O001O001O00001O1O001O1O001O001O001O1O0019G0O103L10O10O10000O2O000O2OO010O02O000O10O01O1VLX^OWO0^3ia0XMZ^OVO2_3fa0XMb^Of2`a0VMb^Ok2_a0QMf^Ol2bb0N1O000O102N2M2O0O2O6K0O11M1O2O2O1O0N3M10O1000O01O001O100O002N2N2N1O0O2O001O000dN[\\OMec01^\\ONcc0O_\\O0bc0Nb\\O0^c00f\\OJ]c04f\\OG]c08f\\OD\\c0;f\\OA]c0>e\\O^O_c0`0c\\OUOgc0j0Q1N101N2O0O100O2O00001N10001N2O001O1N2O2M4KmQ[6"
+      },
+      "labels": {
+        "dino": 415,
+        "clip_context": 747,
+        "clip_masked": 747
+      }
+    },
+    {
+      "track_id": 9,
+      "mask": {
+        "size": [
+          720,
+          1280
+        ],
+        "counts": "kS]87h>5[H4Z74`H3W71gH7k62YGPOiLR1i;1[GYOWKE1O10N26O0W1U=MiF8jKlN1O1W1X=H^DiN\\N:]1g3f;XM^D_OF[3j;ZM]CdNG9KP1h0k2V<aMUCbNMj1b0T2Z<<[CNc<5XCNg<o4M4K5K7J6J5L3L5K4L3N2N2O1N1O1O1O1O2OO010O010OO2O0001O0O10O01O0010O01O1O1N2O01000O101OO1O100000N2N3O0O2N2N200O1O1O1N2O2M2O2M3O1N2M3N4L3M1O2M2M4K5L4N1N3O2M2O1N2O1O1N2O2M2N3M4M3L:G2M4L6J5K3L7iNl@gJ[?n4m@]JNN]?[5[1G8L3L5L3N4fK^^O_3fa0WLd^Oe3Vb0M3L4M4L3L8iMf\\OB;7Sc01k\\O_O9;Pc0\\Od\\O:V16ad0L4K_fm`0"
+      },
+      "labels": {
+        "dino": 415,
+        "clip_context": 747,
+        "clip_masked": 968
+      }
+    },
+    {
+      "track_id": 10,
+      "mask": {
+        "size": [
+          720,
+          1280
+        ],
+        "counts": "^^R6[1jd0h0\\Ob0_Oa0@8G:A`0G8G<D9J6G7H:H9H7I6I7K5I6L5J6K3M4L5K5K4K6K4K5L5K4L3L6K4K5K5L3M4L3N2M4L3N3L4L3L5L3M4L4L4L3M3N2M3M3M3N3L3M3M3N2N2M3M2N3M3N2M3N2M3N2N2M4L2O2M3N2M3M3N2M3N2M2N3L4M3K5M2L5L4M2M4I7L4M2L5L4N1N3N1M4M3N1O1O2N1O2N101N1O2O0O2N100O2O0O101O0O101O0O100O2O000O101O000O101O000O10000000001O000O101O00000000001O00000001O0000000010O01O001O001O001O001O001N2O001O001O0O2O001O00001N100000001N1000000O10000O10000O10000O10000O10000O100O101N100O100O10001N100O2O0O101N10001N100O2O0O2N2O1N1O1O2N1O2O1N1O2O1N2N2O0O2N2N2N3M2N2N2N2N3M2N4L2N3M3L6K6J3M4L:F5K5K4K:G4K6J5L5J8H6J5K7I5K6J5K4M3L4L6K6I5K5J6K6J4J7K6J4K6H8J5I8I6K8G7I6J7K5J8I5F=G8F<D:D?Ab0_O=Ca0[Ol0nMU[Oa01@oe0LmRe16UmZN7TOCX[O1E0N>OCed06[[O10m0]d0n0M1O3M1O5K2N5K1O1O1O2N1O3M1O2N2N2N1O1O3M2N3M1O1O3M3M2N2N2N002N2N1O3M1O1O1O1O1O3M1O2N1O1O3M2N2N2N4L1O2N1O2N2N2N2N1O4L1O3M1O1O3M4L001O1O001O1O1O2N1O002N1O2N2N001O002N1O1O2N1O0000001O00001O001O1O[IZ@60P6e?iI\\@7OR6c?gI^@601Oi5a?PJ`@60U6`?eI`@61U6^?eIa@61V6]?dIb@63U6Z?eIc@64U6X?PJg@R6X?oIf@S6Y?mIe@V6Z?c0MbIi@d5V?\\Jj@d5V?ZJl@g5S?XJn@i5Q?VJPAk5o>TJRA@LV6Q?TJn@F6OJX6R?SJn@F1L23M00T6Q?WJo@F0N3ON2OU6P?VJQAD002ON20U6n>kIQA53IN12NO3Oa0On41_Jj>=VAI2IOb6i>lIUAJ7Z6d>VJ\\Al5b>UJ]An5`>TJ]An5b>RJ^Ao5a>lIdAU6[>VI_A?7^6\\>aIbAc6^>VI[AK8P7\\>UI\\AK8OHn6c>XI]AK70Im6c>XI]AK70In6b>QI^A77JJm6a>RI_A66KJm6a>RI_A0016OKo6_>QI`AO2060I002Ne6`>ZIbAN2050J1O2Nf6_>YIcAN=0D101M20_6Y>]IkA2d0O[O1M11a6O]IU>OoA2MO8OO2K0M20c6U>ZInA64JN5Ll6T>oHnA7ON2V7P>eHnAd00i6P>dHnAf00g6Q>o0O1ObHYBS6g=mI[BR6d=mIbBn5^=SJaBn5^=RJbBROAh6l=VJcBROBh6j=WJbBQOEh6i=WJYBnN33Kh6i=XJXBnN50Jk6h=XJXBmN1O01Ol6g=WJYBmN0010Ol6g=XJWBmN2O10O2Nf6h=\\JXBmN102OO2Nf6h=fJZBcNNn6g=`JZBe5e=c101O00001O001O[I]B]4c=X201O1O001O001O00WIaBb4^=^KcB^NO]5^=o20001O001O001O00000000001O00000000_JfBl1Z=iMfBQM1U5Y=jMfBQM1JO016O_4Z=kNfBl1Z=e3000000000000000O100000000000000O1000000001O0000000000O1000000000000O1000000000000000000000000000000000000O10000000000000000O1000000000000000000000000O10000000000000000000000000000O1000000000000O3N2N1O1O2N1O1N3N1O2N2M2O1O1O1O2N1N3N2N2N2M3N3M5K;eHf@O017X6`?eIk@Q6k?N5L2N2M2O1N2O1N101O1N10001N2N2O000O1O2O1N101N101N2N1O1O2N100O2M2O1O1O2N1O1O2M2O2N2K7M2M5I6K4J6gLm\\OP3]c0L4H:F:I6G:F:CP[OlNZe0g0j0XOlPn4"
+      },
+      "labels": {
+        "dino": 544,
+        "clip_context": 747,
+        "clip_masked": 747
+      }
+    },
+    {
+      "track_id": 11,
+      "mask": {
+        "size": [
+          720,
+          1280
+        ],
+        "counts": "lRme03Wf0<F8J4L3N2L5M2N2N101O100O011N1O00001O0010O010O01O01O01O00010O01O1O010O001O00001O00001O1N3N0N3N1M4L4L4M3K5I9IeWP5"
+      },
+      "labels": {
+        "dino": 352,
+        "clip_context": 532,
+        "clip_masked": 45
+      }
+    }
+  ]
+}

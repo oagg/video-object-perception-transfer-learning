@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-11",
+  "environment": "Python 3.11; local CPU-only verification",
+  "existing_suite": {
+    "passed": 33,
+    "command": "pytest -q",
+    "note": "Includes read-only Jupyter validation; rerun with local port access after sandbox prevented kernel bind."
+  },
+  "new_import_contract_tests": {
+    "passed": 3,
+    "command": "pytest tests/test_final_import.py -q",
+    "checks": [
+      "Changed frozen source rejected despite recomputed transfer ledger",
+      "Reserved adaptation labels rejected despite consistent transfer ledger",
+      "Classifier geometry changes rejected"
+    ]
+  },
+  "lint": "ruff check passed",
+  "format": "ruff format --check passed",
+  "compile": "compileall src scripts passed",
+  "notebook": {
+    "cells": 29,
+    "executed_code_cells": 13,
+    "active_jobs": 0
+  },
+  "evidence": {
+    "transfer_files_verified": 103,
+    "models_executed_locally": false,
+    "weights_transferred": false,
+    "raw_predictions_transferred": false
+  },
+  "limits": "Scientific limits remain in docs/RESULTS.md; CI configuration has not been executed on GitHub."
+}

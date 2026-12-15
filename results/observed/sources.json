@@ -1,0 +1,69 @@
+{
+  "note": "SHA256 values identify the unmodified imported sources; published summaries remove machine-specific paths.",
+  "files": {
+    "runs/exp100_v1/baseline_dev_5_diverse/metrics.json": {
+      "sha256": "1f6180747876f906811978bb0f47d8f728d6a1bade3f2dd56b20aac35e8d9ed4",
+      "bytes": 42384
+    },
+    "runs/exp100_v1/baseline_dev_5_diverse_profile.json": {
+      "sha256": "27c00380e4bcb378945c6158e835b562e17f5191dd03748206b4bbe51bb3ab91",
+      "bytes": 5912
+    },
+    "runs/exp100_v1/sam_oracle_before/sam_metrics.json": {
+      "sha256": "530191a318f0ff195c4d8a27ff5fe4c299f6ace3a3e9bea7ede837307282e678",
+      "bytes": 167
+    },
+    "runs/exp100_v1/sam_oracle_after/sam_metrics.json": {
+      "sha256": "5d22abc2adfe13d822905f84363ec59ac0c4b2fef12d5ff61d39f696280a84b1",
+      "bytes": 167
+    },
+    "runs/exp100_v1/sam_oracle_before/samples.json": {
+      "sha256": "7edd9b1066997e4db91be91f53e32f0719877deeda59d5f01d97015baf9b5c6d",
+      "bytes": 504409
+    },
+    "runs/exp100_v1/sam_oracle_after/samples.json": {
+      "sha256": "c791df608afa043401f82df3049f56bfa4b7797036e2f8a6cc4193449d1186aa",
+      "bytes": 504102
+    },
+    "data/prepared_100_v1/manifest.json": {
+      "sha256": "79e7bb9fde677d41de4e47426ecff6504b761fadd0cfc8a5abe7984107e3bc38",
+      "bytes": 47217
+    },
+    "data/prepared_100_v1/categories.json": {
+      "sha256": "f4f098db395f470c1ea57a49cf269f847c494b2eab03e92eb4365a3b666c3b8b",
+      "bytes": 6744
+    },
+    "data/prepared_100_v1/preparation_report.json": {
+      "sha256": "157e853c2f39e551e8ba555dd64012b34aab06028a85bd7d46953257ac98a0f1",
+      "bytes": 48291
+    },
+    "data/prepared/audit.json": {
+      "sha256": "3d2a00a7edcff304482a390ec43e42ecda2440ad55bbaa1d96e1947a748290b3",
+      "bytes": 312227
+    },
+    "runs/exp100_v1/baseline_dev_5_diverse/model_versions.json": {
+      "sha256": "dcfef6ae8c798e04aa8d720ce99bfe78936d5d1b45716f6b2c1ef42848b73cb8",
+      "bytes": 2715
+    },
+    "runs/exp100_v1/baseline_dev_5_diverse/tracks_606.json": {
+      "sha256": "95f3e594ae77381e3348e2f80dfb6a97766987071286990c06df6bfc8a6c9d3d",
+      "bytes": 781723
+    },
+    "data/prepared_100_v1/train_samples.json": {
+      "sha256": "c39759dbec629c9b9ebd4c81d7344149deda952c7112b91583d8173de41e8e83",
+      "bytes": 1387889
+    },
+    "data/prepared_100_v1/dev_samples.json": {
+      "sha256": "f6abe14fe9d73d0d1ad33a45b92d949cdb70319dc66b1f95913a64d3d2ab94c3",
+      "bytes": 135308
+    },
+    "runs/exp100_v1/sam_adapt/first_backward_gradients.json": {
+      "sha256": "927e15c7b3d4d51d27a9cce9d0c175a64b4eebb605809e102b8b750ac0806ac2",
+      "bytes": 76338
+    },
+    "runs/exp100_v1/sam_adapt/trainable_parameters.json": {
+      "sha256": "fd11dc8b990dc5873e5d427d73e949303a8659f49a6aadb70b80fa116863c508",
+      "bytes": 102888
+    }
+  }
+}

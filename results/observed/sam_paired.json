@@ -1,0 +1,31 @@
+{
+  "oracle": {
+    "samples": 1323,
+    "videos": 242,
+    "mean_iou_delta": 8.755554511364082e-05,
+    "median_iou_delta": -0.0032004281604561813,
+    "improved": 588,
+    "worsened": 735,
+    "unchanged": 0,
+    "video_cluster_bootstrap_95_percentile": [
+      -0.007756396438446881,
+      0.008715244407440138
+    ],
+    "replicates": 2000
+  },
+  "perturbed": {
+    "samples": 1323,
+    "videos": 242,
+    "mean_iou_delta": 0.09750562714965312,
+    "median_iou_delta": 0.0038479201106005334,
+    "improved": 715,
+    "worsened": 608,
+    "unchanged": 0,
+    "video_cluster_bootstrap_95_percentile": [
+      0.07399683528283632,
+      0.12142305120781048
+    ],
+    "replicates": 2000
+  },
+  "interpretation": "Exploratory paired uncertainty conditional on one run, selected checkpoint, prepared samples and synthetic jitter policy. Videos, not frames, are resampled. Not independent-test significance; scene independence and training-seed variance are unverified."
+}

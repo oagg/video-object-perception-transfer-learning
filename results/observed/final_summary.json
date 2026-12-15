@@ -1,0 +1,112 @@
+{
+  "frozen_code_sha256": "5975712aca5e79c1f6c6cfa9ae7fdcb360a4554335f4e64637259cbcc8297463",
+  "reference_run": "runs/exp100_v1/dev_compare_sam_clip",
+  "validation": {
+    "transfer_files_verified": 103,
+    "full_split_membership": true,
+    "reserved_labeled_adaptation_samples": 0,
+    "matched_geometry_shared": true,
+    "frozen_code_and_final_model_provenance": true,
+    "note": "Checkpoints, raw annotations, full predictions and external SAM source were not transferred; their recorded hashes are retained, not locally reverified."
+  },
+  "splits": {
+    "dev": {
+      "videos": 418,
+      "variants": {
+        "clip_adapted": {
+          "AP": 0.17808586008542807,
+          "base_AP": 0.17794874590322607,
+          "reserved_AP": 0.17927875347058514,
+          "matched_macro_f1": 0.5904204028989943,
+          "track_coverage": 0.7988505747126436,
+          "matched_tracks": 695,
+          "ground_truth_tracks": 870,
+          "predicted_tracks": 4788,
+          "unmatched_predictions": 4093
+        },
+        "clip_context": {
+          "AP": 0.14033017726240385,
+          "base_AP": 0.14418213715385877,
+          "reserved_AP": 0.10681812620674616,
+          "matched_macro_f1": 0.48152779134067963,
+          "track_coverage": 0.7988505747126436,
+          "matched_tracks": 695,
+          "ground_truth_tracks": 870,
+          "predicted_tracks": 4788,
+          "unmatched_predictions": 4093
+        },
+        "clip_masked": {
+          "AP": 0.1567848573857608,
+          "base_AP": 0.15437663772372365,
+          "reserved_AP": 0.17773636844548418,
+          "matched_macro_f1": 0.49446304554964565,
+          "track_coverage": 0.7988505747126436,
+          "matched_tracks": 695,
+          "ground_truth_tracks": 870,
+          "predicted_tracks": 4788,
+          "unmatched_predictions": 4093
+        },
+        "dino": {
+          "AP": 0.14500154343212263,
+          "base_AP": 0.1493816305142552,
+          "reserved_AP": 0.10689478581756884,
+          "matched_macro_f1": 0.40574483401503336,
+          "track_coverage": 0.7988505747126436,
+          "matched_tracks": 695,
+          "ground_truth_tracks": 870,
+          "predicted_tracks": 4788,
+          "unmatched_predictions": 4093
+        }
+      }
+    },
+    "holdout": {
+      "videos": 419,
+      "variants": {
+        "clip_adapted": {
+          "AP": 0.15853779203601873,
+          "base_AP": 0.15052912894187978,
+          "reserved_AP": 0.22741229464561358,
+          "matched_macro_f1": 0.5450395367353955,
+          "track_coverage": 0.7576374745417516,
+          "matched_tracks": 744,
+          "ground_truth_tracks": 982,
+          "predicted_tracks": 4727,
+          "unmatched_predictions": 3983
+        },
+        "clip_context": {
+          "AP": 0.12738276964677653,
+          "base_AP": 0.12330945843772514,
+          "reserved_AP": 0.16241324604461851,
+          "matched_macro_f1": 0.46752974800641073,
+          "track_coverage": 0.7576374745417516,
+          "matched_tracks": 744,
+          "ground_truth_tracks": 982,
+          "predicted_tracks": 4727,
+          "unmatched_predictions": 3983
+        },
+        "clip_masked": {
+          "AP": 0.14544871036910065,
+          "base_AP": 0.1359811258778683,
+          "reserved_AP": 0.22686993699369934,
+          "matched_macro_f1": 0.4573540826636163,
+          "track_coverage": 0.7576374745417516,
+          "matched_tracks": 744,
+          "ground_truth_tracks": 982,
+          "predicted_tracks": 4727,
+          "unmatched_predictions": 3983
+        },
+        "dino": {
+          "AP": 0.15038770105165153,
+          "base_AP": 0.14562763520010436,
+          "reserved_AP": 0.19132426737495709,
+          "matched_macro_f1": 0.41524274872220235,
+          "track_coverage": 0.7576374745417516,
+          "matched_tracks": 744,
+          "ground_truth_tracks": 982,
+          "predicted_tracks": 4727,
+          "unmatched_predictions": 3983
+        }
+      }
+    }
+  }
+}

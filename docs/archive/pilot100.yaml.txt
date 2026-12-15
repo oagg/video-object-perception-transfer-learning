@@ -1,0 +1,175 @@
+seed: 42
+device: cuda
+data:
+  train_annotations: data/lvvis/train_instances.json
+  val_annotations: data/lvvis/val_instances.json
+  train_frames: data/lvvis/train/train/JPEGImages
+  val_frames: data/lvvis/val/val/JPEGImages
+  fps: 5.0
+  dev_fraction: 0.5
+  category_ids:
+  - 773
+  - 1112
+  - 527
+  - 932
+  - 1153
+  - 936
+  - 931
+  - 580
+  - 63
+  - 981
+  - 135
+  - 196
+  - 479
+  - 598
+  - 224
+  - 145
+  - 868
+  - 1167
+  - 107
+  - 1044
+  - 577
+  - 142
+  - 970
+  - 346
+  - 497
+  - 156
+  - 331
+  - 1146
+  - 317
+  - 173
+  - 438
+  - 361
+  - 784
+  - 796
+  - 538
+  - 675
+  - 318
+  - 314
+  - 130
+  - 746
+  - 1033
+  - 219
+  - 237
+  - 1023
+  - 56
+  - 636
+  - 895
+  - 747
+  - 1097
+  - 544
+  - 857
+  - 159
+  - 613
+  - 1131
+  - 1095
+  - 959
+  - 600
+  - 409
+  - 572
+  - 147
+  - 468
+  - 795
+  - 706
+  - 359
+  - 427
+  - 522
+  - 924
+  - 115
+  - 554
+  - 368
+  - 723
+  - 961
+  - 144
+  - 489
+  - 248
+  - 968
+  - 1154
+  - 379
+  - 123
+  - 136
+  - 357
+  - 490
+  - 475
+  - 1139
+  - 211
+  - 532
+  - 1149
+  - 398
+  - 1053
+  - 766
+  - 604
+  - 888
+  - 118
+  - 539
+  - 915
+  - 84
+  - 484
+  - 416
+  - 543
+  - 519
+  reserved_category_ids:
+  - 84
+  - 107
+  - 145
+  - 173
+  - 224
+  - 318
+  - 398
+  - 475
+  - 784
+  - 1153
+  sample_stride: 5
+  max_train_samples: 3000
+  max_dev_samples: 500
+paths:
+  prepared: data/prepared_pilot100
+  output: runs/pilot100
+models:
+  dino: IDEA-Research/grounding-dino-tiny
+  dino_revision: main
+  clip: openai/clip-vit-base-patch16
+  clip_revision: main
+  sam_config: configs/sam2.1/sam2.1_hiera_b+.yaml
+  sam_checkpoint: checkpoints/sam2.1_hiera_base_plus.pt
+  sam_adapted: null
+  clip_adapter: null
+detector:
+  max_tokens: 256
+  threshold: 0.3
+  nms_iou: 0.65
+  every_n_frames: 2
+  max_detections: 50
+tracking:
+  match_iou: 0.3
+  max_missed_detection_events: 3
+  min_mask_pixels: 32
+classification:
+  every_n_frames: 2
+  batch_size: 32
+  crop_margin: 0.1
+  background:
+  - 127
+  - 127
+  - 127
+  templates:
+  - a photo of a {}.
+  - a close-up photo of a {}.
+  adapter_crop: masked
+training:
+  sam:
+    epochs: 3
+    lr: 1.0e-05
+    box_jitter: 0.08
+    grad_accumulation: 4
+  clip:
+    epochs: 8
+    lr: 0.0001
+    weight_decay: 0.01
+    batch_size: 64
+    adapter_hidden: 128
+    gt_probability: 0.5
+    distillation_weight: 0.5
+evaluation:
+  max_dets: 100
+  match_iou: 0.5

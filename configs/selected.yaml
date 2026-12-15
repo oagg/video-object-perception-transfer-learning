@@ -1,0 +1,182 @@
+seed: 42
+device: cuda
+data:
+  train_annotations: data/lvvis/train_instances.json
+  val_annotations: data/lvvis/val_instances.json
+  train_frames: data/lvvis/train/train/JPEGImages
+  val_frames: data/lvvis/val/val/JPEGImages
+  fps: 5.0
+  dev_fraction: 0.5
+  category_ids:
+  - 773
+  - 107
+  - 346
+  - 213
+  - 427
+  - 961
+  - 723
+  - 544
+  - 600
+  - 489
+  - 1149
+  - 357
+  - 90
+  - 415
+  - 1182
+  - 224
+  - 1044
+  - 970
+  - 331
+  - 173
+  - 317
+  - 784
+  - 84
+  - 359
+  - 352
+  - 1146
+  - 438
+  - 497
+  - 744
+  - 948
+  - 860
+  - 22
+  - 1009
+  - 1128
+  - 1172
+  - 135
+  - 145
+  - 598
+  - 142
+  - 156
+  - 796
+  - 314
+  - 746
+  - 248
+  - 475
+  - 379
+  - 413
+  - 988
+  - 903
+  - 1095
+  - 65
+  - 795
+  - 1103
+  - 675
+  - 219
+  - 398
+  - 282
+  - 688
+  - 181
+  - 384
+  - 695
+  - 924
+  - 412
+  - 467
+  - 522
+  - 766
+  - 48
+  - 1112
+  - 527
+  - 932
+  - 1153
+  - 981
+  - 479
+  - 361
+  - 1033
+  - 572
+  - 38
+  - 968
+  - 266
+  - 196
+  - 1114
+  - 1167
+  - 857
+  - 613
+  - 123
+  - 532
+  - 621
+  - 1015
+  - 366
+  - 130
+  - 1097
+  - 237
+  - 56
+  - 45
+  - 368
+  - 747
+  - 490
+  - 416
+  - 888
+  - 604
+  reserved_category_ids:
+  - 142
+  - 173
+  - 181
+  - 196
+  - 346
+  - 600
+  - 675
+  - 784
+  - 1095
+  - 1097
+  sample_stride: 5
+  max_train_samples: 18000
+  max_dev_samples: 1800
+paths:
+  prepared: data/prepared_100_v1
+  output: runs/exp100_v1
+models:
+  dino: IDEA-Research/grounding-dino-tiny
+  dino_revision: a2bb814dd30d776dcf7e30523b00659f4f141c71
+  clip: openai/clip-vit-base-patch16
+  clip_revision: 57c216476eefef5ab752ec549e440a49ae4ae5f3
+  sam_config: configs/sam2.1/sam2.1_hiera_b+.yaml
+  sam_checkpoint: checkpoints/sam2.1_hiera_base_plus.pt
+  sam_adapted: runs/exp100_v1/sam_adapt/best.pt
+  clip_adapter: runs/exp100_v1/clip_adapt/best.pt
+  sam_checkpoint_sha256: a2345aede8715ab1d5d31b4a509fb160c5a4af1970f199d9054ccfb746c004c5
+detector:
+  max_tokens: 256
+  threshold: 0.3
+  nms_iou: 0.65
+  every_n_frames: 2
+  max_detections: 50
+tracking:
+  match_iou: 0.3
+  max_missed_detection_events: 3
+  min_mask_pixels: 32
+classification:
+  every_n_frames: 2
+  batch_size: 32
+  crop_margin: 0.1
+  background:
+  - 127
+  - 127
+  - 127
+  templates:
+  - a photo of a {}.
+  - a close-up photo of a {}.
+  adapter_crop: masked
+training:
+  sam:
+    epochs: 3
+    lr: 1.0e-05
+    box_jitter: 0.08
+    grad_accumulation: 4
+    log_every: 100
+  clip:
+    epochs: 8
+    lr: 0.0001
+    weight_decay: 0.01
+    batch_size: 64
+    adapter_hidden: 128
+    gt_probability: 0.5
+    distillation_weight: 0.5
+evaluation:
+  max_dets: 100
+  match_iou: 0.5
+preparation:
+  script: scripts/prepare_100_v1.py
+  policy: per_category_round_robin_videos_then_instances_without_replacement
+  train_quota_per_category: 200
+  dev_quota_per_category: 20

@@ -1,0 +1,64 @@
+seed: 42
+device: cuda
+data:
+  train_annotations: data/lvvis/train_instances.json
+  val_annotations: data/lvvis/val_instances.json
+  train_frames: data/lvvis/train/train/JPEGImages
+  val_frames: data/lvvis/val/val/JPEGImages
+  fps: 5.0
+  dev_fraction: 0.5
+  # null = all categories; use an explicit list of numeric IDs for a subset.
+  category_ids: null
+  # Those categories are excluded from ALL adaptation samples.
+  reserved_category_ids: []
+  sample_stride: 5
+  max_train_samples: 3000
+  max_dev_samples: 500
+paths:
+  prepared: data/prepared
+  output: runs
+models:
+  dino: IDEA-Research/grounding-dino-tiny
+  dino_revision: main
+  clip: openai/clip-vit-base-patch16
+  clip_revision: main
+  sam_config: configs/sam2.1/sam2.1_hiera_b+.yaml
+  sam_checkpoint: checkpoints/sam2.1_hiera_base_plus.pt
+  sam_adapted: null
+  clip_adapter: null
+detector:
+  max_tokens: 256
+  threshold: 0.30
+  nms_iou: 0.65
+  every_n_frames: 2
+  max_detections: 50
+tracking:
+  match_iou: 0.30
+  max_missed_detection_events: 3
+  min_mask_pixels: 32
+classification:
+  every_n_frames: 2
+  batch_size: 32
+  crop_margin: 0.10
+  background: [127, 127, 127]
+  templates: ["a photo of a {}.", "a close-up photo of a {}."]
+  # All variants are computed from identical masks and IDs.
+  adapter_crop: masked
+training:
+  sam:
+    epochs: 3
+    lr: 0.00001
+    box_jitter: 0.08
+    grad_accumulation: 4
+  clip:
+    epochs: 8
+    lr: 0.0001
+    weight_decay: 0.01
+    batch_size: 64
+    adapter_hidden: 128
+    gt_probability: 0.5
+    distillation_weight: 0.5
+evaluation:
+  max_dets: 100
+  match_iou: 0.5
+

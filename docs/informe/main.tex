@@ -1,0 +1,59 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx,booktabs,amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\authorfill}[1]{\par\noindent\textit{Author completion: #1}\par}
+\title{Where Performance Is Lost in a Modular Video Perception Pipeline: A Controlled Transfer Study}
+\author{\IEEEauthorblockN{Omar Andr\'es Gordillo}\IEEEauthorblockA{Universidad San Francisco de Quito}}
+\begin{document}
+\maketitle
+\begin{abstract}
+This author-completion scaffold organizes recorded evidence from a frozen Grounding DINO--SAM 2.1--CLIP pipeline. It distinguishes macro AP from an instance-weighted mean of category AP, preserves the observed hold-out, and documents stage-specific limitations. No models or hold-out evaluators were run to generate these summaries. The original author completes the narrative before submission.
+\end{abstract}
+\begin{IEEEkeywords}video perception, partial fine-tuning, error diagnosis, transfer learning\end{IEEEkeywords}
+\section{Problem and Hypotheses}
+\authorfill{Motivate video perception and state falsifiable stage-specific hypotheses; avoid a universal improvement claim. The present system does not construct a 3D map.}
+\section{Data and Protocol}
+LV-VIS~\cite{lvvis} training videos are used for adaptation; its public validation set is divided into 418 dev and 419 hold-out videos. Of 100 inference categories, 90 supply adaptation labels and ten are reserved. Training uses 13,394 instance-frame samples and adaptation dev uses 1,323. Three base categories lack adaptation-dev samples. Video IDs are split-disjoint; scene independence is unverified. Reserved labeled adaptation samples: zero. Reserved classes can have pretraining exposure and background presence.
+\authorfill{Explain category selection, quotas, seed 42, sparse support, and video/instance/frame distinctions from the configuration and ledgers.}
+\section{Stage-wise Method and Transfer Policy}
+\begin{figure*}[t]\centering
+\includegraphics[width=.94\textwidth]{../transfer_learning.png}
+\caption{Transfer policy: frozen DINO; partial SAM decoder adaptation; frozen CLIP encoders with a trainable residual adapter.}\end{figure*}
+Grounding DINO~\cite{dino} is frozen. SAM 2.1~\cite{sam2} updates 4,190,437 partial-decoder parameters of 80,850,178; its image encoder, prompt encoder and video memory are not gradient-trained here. CLIP ViT-B/16~\cite{clip} keeps image/text encoders frozen and updates 131,712 parameters of a residual 512--128--512 MLP, following feature-adapter precedents~\cite{adapter}. All classifier variants share masks, trajectory IDs and ranking in the frozen comparison.
+\authorfill{Describe detection events, temporal propagation and geometric association; distinguish runtime memory updates from gradient training. Cite the original models, dataset and residual-adapter precedent.}
+\section{Training and Data Augmentation}
+SAM: three epochs, AdamW learning rate $10^{-5}$, gradient accumulation four; train horizontal flip with probability 0.5, and box jitter uniformly bounded by 8\% of box dimensions. CLIP: eight epochs, AdamW learning rate $10^{-4}$, weight decay 0.01, batch size 64; ground-truth/predicted feature mixture 0.5, KL weight 0.5. Training-cache brightness is sampled uniformly in $[0.85,1.15]$ once per sample; dev brightness is unchanged. Context and masked crops use margin 0.1 and masked background RGB $(127,127,127)$. Cached SAM predictions use jittered GT boxes, not DINO proposals. Best CLIP epoch is seven by base-label adaptation-dev macro-F1.
+\section{Development Results}
+\input{tables/aggregate.tex}
+The weighted diagnostic is $\sum_c n_c AP_c / \sum_c n_c$ over evaluable categories. Undefined AP is excluded, never replaced by zero. It is not pooled AP. Dev has 97 evaluable categories. Adapted CLIP leads macro AP; its weighted mean is close to DINO.
+\authorfill{Discuss heterogeneous class changes using the per-category tables; do not assert that rarity causes gains.}
+\section{Selection and Freeze}
+The reference run is \texttt{dev\_compare\_sam\_clip}. Configuration, recorded model hashes and model-code hash were frozen before the observed hold-out. The recorded code hash begins \texttt{5975712aca5e79c1}. Its full value is retained in \texttt{results/observed/final\_summary.json}. Analysis scripts added in this revision are outside the frozen model source. No refreezing or test-based tuning was performed.
+\section{Observed Hold-out Results}
+Hold-out contains 419 videos and 96 evaluable categories. Adapted CLIP has higher macro AP than DINO, whereas DINO has higher instance-weighted category AP (Table~\ref{tab:aggregate}). Adapted CLIP wins in 43 categories, loses in 36 and ties in 17. These descriptive results do not establish statistical significance.
+\input{tables/reserved.tex}
+Only 58 annotated instances support the ten reserved classes (Table~\ref{tab:reserved}); the result does not establish recognition of concepts unseen in pretraining.
+\section{Error Analysis}
+Of 982 hold-out GT tracks, 744 are geometrically matched; 3,983 of 4,727 predictions have no match. Filtered annotations, duplicates, classification and association can all contribute. Unmatched predictions are not automatically nonexistent objects. The cached-dev audit localizes 7,765 of 9,698 detector-event instances at box IoU $\geq0.5$ using any class, but only 4,664 with the correct DINO class. These best-box counts precede one-to-one matching and are not official recall.
+\begin{figure*}[t]\centering
+\includegraphics[width=.96\textwidth]{../assets/ap_delta_support_v1.png}
+\caption{Descriptive class-wise adapted-minus-DINO AP versus annotated support, with reserved classes separated. Positive and negative effects coexist. No test-based model selection follows this plot.}\end{figure*}
+For SAM oracle GT boxes, mean IoU change is $+0.0000876$, median $-0.00320$, with video-cluster interval $[-0.0078,0.0087]$. Under the same synthetic jitter family used during training, mean change is $+0.09751$, median $+0.00385$, with interval $[0.0740,0.1214]$. These paired dev intervals do not demonstrate a gain on actual DINO boxes or global AP.
+\begin{figure*}[t]\centering
+\includegraphics[width=.92\textwidth]{../assets/sam_uncertainty_context_v1.png}
+\caption{Existing paired SAM diagnostic. Its IoU uncertainty is not an interval for global video AP.}\end{figure*}
+\authorfill{Discuss confidence-group medians from unmatched\_diagnostics\_v1.json. Record-level unmatched category/confidence distributions are unavailable in the lightweight evidence.}
+\paragraph{Post-hold-out exploratory dev ranking.}
+A subsequent dev-only joint confidence ranking changes AP from 17.81\% to 26.78\% on the same predictions. It was designed after observing hold-out, is not a test result, and does not change masks, labels or duplicates.
+\section{Ethical Use of Data and Models}
+\href{https://github.com/haochenheheda/LVVIS}{LV-VIS} declares CC BY-NC-SA 4.0 for non-commercial research. \href{https://youtube-vos.org/dataset/term/}{YouTube-VOS annotation terms} differ and do not grant rights over all underlying video. See the linked official terms and \texttt{docs/ETHICS.md}; MIT applies only to original author-owned code. Hold-out contains 304 annotated person tracks, not necessarily distinct individuals. Identifiable people, surveillance misuse, closed-vocabulary mislabeling, and unsafe downstream mapping require explicit discussion. The measured five-video pilot used 201.90 seconds wall time and 4.37 GiB peak process-allocated GPU memory on a shared H200. Energy and carbon measurements are unavailable.
+\authorfill{Complete the ethical discussion and cite official data/model terms.}
+\section{Limitations}
+One training seed; checkpoint selection on dev; scene independence unverified; sparse reserved support; no complete original-SAM pipeline baseline. Global AP confidence intervals are unavailable. A bootstrap of mean per-video AP would estimate a different quantity. Valid global-AP intervals require raw sufficient evidence and recomputing the global metric on paired video draws, outside this revision's constraints. Neither significance nor absence of an effect follows from missing intervals.
+\section{Future Work}
+\authorfill{Prioritize independently evaluated confidence/rejection, detector and association diagnosis, and then geometric inputs for semantic mapping. A new independent evaluation is needed before claiming improvements informed by the observed hold-out. More data is a future controlled experiment, not a result of this delivery.}
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

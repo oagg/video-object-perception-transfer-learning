@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/haochenheheda/LVVIS",
+  "commit": "cc3cdf4fea04c4b70baf67f472d88aee7156eb86",
+  "path": "ov2seg/data_video/datasets/ytvis_api",
+  "changes": [
+    "ytvoseval.py: dtype=np.float -> dtype=np.float64 (two occurrences)"
+  ],
+  "files": {
+    "lvvis.py": {
+      "original_sha256": "0fe64df99b058780a735380b8e31a5d14ffd6db5b84ac83b23e0b42f5facfecc",
+      "vendored_sha256": "0fe64df99b058780a735380b8e31a5d14ffd6db5b84ac83b23e0b42f5facfecc"
+    },
+    "ytvoseval.py": {
+      "original_sha256": "59f4902c9cfd84da5a0cc19684ed8ac33e8d7bf9a9948c7006f09ace2c1c6f69",
+      "vendored_sha256": "0c632f9ae09ddd68cf7608a4bc457221b585ed69c6adf413fa06de0c1a8b37f1"
+    }
+  }
+}
